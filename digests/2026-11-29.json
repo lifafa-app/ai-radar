@@ -1,0 +1,230 @@
+{
+  "summary": "24 new items collected. Ranked by keywords because Gemini was not available.",
+  "two_reel_day": false,
+  "two_reel_reason": "",
+  "picks": [
+    {
+      "title": "To evaluate the safety of our systems, Anthropic is giving employee-like access to a team from METR, a nonprofit that evaluates frontier AI models, and we're in",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [],
+      "sources": [
+        "https://www.anthropic.com/news/an-update-on-independent-evaluators"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Research Introducing Timestral State-of-the-art probabilistic forecasts with just 209M parameters, outperforming larger models on CPU. October 15, 2026 By Mistr",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [],
+      "sources": [
+        "https://mistral.ai/news/timestral/"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "934 points, 360 comments on Hacker News"
+      ],
+      "sources": [
+        "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+      ],
+      "verify": []
+    }
+  ],
+  "sections": {
+    "Model launches & updates": [
+      {
+        "title": "Research Introducing Timestral State-of-the-art probabilistic forecasts with just 209M parameters, outperforming larger models on CPU. October 15, 2026 By Mistr",
+        "one_line": "",
+        "url": "https://mistral.ai/news/timestral/",
+        "source": "Mistral",
+        "importance": 5
+      }
+    ],
+    "Apps & tools": [
+      {
+        "title": "To evaluate the safety of our systems, Anthropic is giving employee-like access to a team from METR, a nonprofit that evaluates frontier AI models, and we're in",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
+        "source": "Anthropic",
+        "importance": 5
+      },
+      {
+        "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+        "one_line": "934 points, 360 comments on Hacker News",
+        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+        "one_line": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+        "one_line": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+        "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+        "one_line": "The UK Parliament is turning up the pressure on Anthropic. Committee chair Liam Byrne is demanding the unredacted METR safety report on AI acceleration by Decem",
+        "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
+        "one_line": "Ant Group's Afu team open-sourced LingSante-3.1-flash, a 560B-parameter MoE medical AI model with 25B active parameters, a 1M-token context and an MIT license. ",
+        "url": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/",
+        "source": "MarkTechPost",
+        "importance": 3
+      },
+      {
+        "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+        "one_line": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than the",
+        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+        "source": "Simon Willison",
+        "importance": 2
+      },
+      {
+        "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+        "one_line": "279 points, 89 comments on Hacker News",
+        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+        "one_line": "112 points, 85 comments on Hacker News",
+        "url": "https://github.com/RiccardoSottini/AffrescoUI",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "AI Isn't That Dangerous",
+        "one_line": "59 points, 75 comments on Hacker News",
+        "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+        "one_line": "59 points, 15 comments on Hacker News",
+        "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "If AI takes every job who will buy things?",
+        "one_line": "54 points, 166 comments on Hacker News",
+        "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+        "one_line": "47 points, 36 comments on Hacker News",
+        "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+        "one_line": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+        "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      },
+      {
+        "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+        "one_line": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor bu",
+        "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
+        "one_line": "Terence Tao outlines his vision of \"Big Math\" on the Hard Fork podcast. Instead of solo work, human-AI teams would systematically map thousands of problems. He ",
+        "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
+        "one_line": "Google Deepmind tests the reliability of 18 AI models with \"Humanity's First Exam.\" Top models solve nearly every task family at least once, but even leaders li",
+        "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "datasette-charts-pie 0.1a0",
+        "one_line": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exe",
+        "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+        "source": "Simon Willison",
+        "importance": 1
+      },
+      {
+        "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+        "one_line": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've take",
+        "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+        "source": "The Verge AI",
+        "importance": 1
+      },
+      {
+        "title": "OpenCrawl",
+        "one_line": "Multiplayer for your coding agents Discussion | Link",
+        "url": "https://www.producthunt.com/products/opencrawl",
+        "source": "Product Hunt",
+        "importance": 1
+      },
+      {
+        "title": "Stacktrace",
+        "one_line": "Real-time steering and guardrails for AI agents Discussion | Link",
+        "url": "https://www.producthunt.com/products/stacktrace",
+        "source": "Product Hunt",
+        "importance": 1
+      }
+    ],
+    "Benchmarks & leaderboards": [],
+    "Research worth explaining": [
+      {
+        "title": "Trending on Hugging Face: baidu/ERNIE-5.5-Flash-Preview",
+        "one_line": "432 likes, pipeline: text-generation",
+        "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+        "source": "Hugging Face trending",
+        "importance": 2
+      }
+    ],
+    "Business & industry": [
+      {
+        "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
+        "one_line": "Embo raised $110 million in seed funding to build a universal robot brain with world models. Its AI learns how the physical world works from internet video and ",
+        "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
+        "source": "The Decoder",
+        "importance": 2
+      }
+    ]
+  }
+}
