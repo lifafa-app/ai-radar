@@ -1,0 +1,217 @@
+{
+  "summary": "22 new items collected. Ranked by keywords because Gemini was not available.",
+  "two_reel_day": false,
+  "two_reel_reason": "",
+  "picks": [
+    {
+      "title": "Google account banned due to Gemini usage?",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "562 points, 365 comments on Hacker News"
+      ],
+      "sources": [
+        "https://twitter.com/complex_maths/status/2126864616538165581"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "298 points, 245 comments on Hacker News"
+      ],
+      "sources": [
+        "https://twitter.com/AndrewCurran_/status/2127127873802911864"
+      ],
+      "verify": []
+    },
+    {
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "285 points, 179 comments on Hacker News"
+      ],
+      "sources": [
+        "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3"
+      ],
+      "verify": []
+    }
+  ],
+  "sections": {
+    "Model launches & updates": [],
+    "Apps & tools": [
+      {
+        "title": "Google account banned due to Gemini usage?",
+        "one_line": "562 points, 365 comments on Hacker News",
+        "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+        "one_line": "298 points, 245 comments on Hacker News",
+        "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+        "one_line": "285 points, 179 comments on Hacker News",
+        "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Claude and I found a dwarf planet candidate",
+        "one_line": "207 points, 97 comments on Hacker News",
+        "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Perplexity and Cloudflare decision models carry China bias",
+        "one_line": "109 points, 95 comments on Hacker News",
+        "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
+        "one_line": "73 points, 23 comments on Hacker News",
+        "url": "https://twitter.com/nixonist/status/2126542374914650114",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Leaked Gemini API Key Could Lead to Entire Google Account Suspension",
+        "one_line": "42 points, 4 comments on Hacker News",
+        "url": "https://twitter.com/edandersen/status/2127012038471987306",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+        "one_line": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, a",
+        "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+        "one_line": "Two amateur astronomers use OpenAI's AI tools to search old NASA space telescope data for new planets. An expert independently confirms two of their finds, but ",
+        "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+        "one_line": "618 points, 299 comments on Hacker News",
+        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+        "one_line": "92 points, 87 comments on Hacker News",
+        "url": "https://pequalnp.com/pnp",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+        "one_line": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+        "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      },
+      {
+        "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+        "one_line": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published ",
+        "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+        "one_line": "US philosopher Thomas Nagel, known for his essay \"What Is It Like to Be a Bat?\", calls any attribution of consciousness to AI systems \"just ridiculous.\" The 89-",
+        "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+        "one_line": "Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spendi",
+        "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+        "one_line": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymo",
+        "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+        "one_line": "LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR model that runs inside LiteParse on CPU. It reads text, rebuilds tables and recovers layout",
+        "url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
+        "source": "MarkTechPost",
+        "importance": 2
+      },
+      {
+        "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+        "one_line": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16t",
+        "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+        "source": "Simon Willison",
+        "importance": 1
+      },
+      {
+        "title": "sqlite-utils 4.2.2",
+        "one_line": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf R",
+        "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+        "source": "Simon Willison",
+        "importance": 1
+      },
+      {
+        "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+        "one_line": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+        "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+        "source": "TechCrunch AI",
+        "importance": 1
+      },
+      {
+        "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+        "one_line": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+        "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+        "source": "TechCrunch AI",
+        "importance": 1
+      },
+      {
+        "title": "Jensen Huang scheduled to testify before Congress this week",
+        "one_line": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning f",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+        "source": "The Verge AI",
+        "importance": 1
+      }
+    ],
+    "Benchmarks & leaderboards": [],
+    "Research worth explaining": [],
+    "Business & industry": []
+  }
+}
