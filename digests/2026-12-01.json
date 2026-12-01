@@ -1,0 +1,343 @@
+{
+  "summary": "74 new items collected. Ranked by keywords because Gemini was not available.",
+  "two_reel_day": false,
+  "two_reel_reason": "",
+  "picks": [
+    {
+      "title": "Research Introducing Mistral Multimodal Embed Mistral Multimodal Embed, aka Clipstral, is an open-weight 1.2B multimodal embedding model for images, videos and ",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [],
+      "sources": [
+        "https://mistral.ai/news/mistral-multimodal-embed/"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Anthropic is pausing the release of advanced AI models to improve safety",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "50 points, 2 comments on Hacker News"
+      ],
+      "sources": [
+        "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "Anthropic is delaying pretraining of its next generation of models by at least six weeks and reassigning more than 100 employees to safety teams. At the same time, CEO Dario Amodei is pushing for a bi"
+      ],
+      "sources": [
+        "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/"
+      ],
+      "verify": []
+    }
+  ],
+  "sections": {
+    "Model launches & updates": [
+      {
+        "title": "Research Introducing Mistral Multimodal Embed Mistral Multimodal Embed, aka Clipstral, is an open-weight 1.2B multimodal embedding model for images, videos and ",
+        "one_line": "",
+        "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "We're rolling out a new model training control for Search Services History.",
+        "one_line": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+        "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+        "source": "Google AI",
+        "importance": 5
+      }
+    ],
+    "Apps & tools": [
+      {
+        "title": "Anthropic is pausing the release of advanced AI models to improve safety",
+        "one_line": "50 points, 2 comments on Hacker News",
+        "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+        "source": "Hacker News",
+        "importance": 5
+      },
+      {
+        "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+        "one_line": "Anthropic is delaying pretraining of its next generation of models by at least six weeks and reassigning more than 100 employees to safety teams. At the same ti",
+        "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+        "source": "The Decoder",
+        "importance": 5
+      },
+      {
+        "title": "Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code",
+        "one_line": "Claude-BugHunter is an open-source skill bundle that gives Claude Code 85 bug bounty and external red-team skills, 16 slash commands, a scope-enforcing engine a",
+        "url": "https://www.marktechpost.com/2026/11/30/elementalsoul-claude-bughunter-bug-bounty-skills-claude-code/",
+        "source": "MarkTechPost",
+        "importance": 5
+      },
+      {
+        "title": "People report Claude sabotages any ML-related projects/tasks",
+        "one_line": "1072 points, 362 comments on Hacker News",
+        "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+        "one_line": "683 points, 340 comments on Hacker News",
+        "url": "https://cirg.org/statements/1/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Cryptanalytic result from Anthropic: paper title leaked",
+        "one_line": "550 points, 757 comments on Hacker News",
+        "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+        "one_line": "513 points, 173 comments on Hacker News",
+        "url": "https://weights-as-code.pages.dev/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+        "one_line": "194 points, 79 comments on Hacker News",
+        "url": "https://bel.belfortlabs.com/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "GPT-6 Astra sabotages AI safety efforts",
+        "one_line": "88 points, 35 comments on Hacker News",
+        "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic to announce it cracked quantum-resistant ML-KEM encryption",
+        "one_line": "55 points, 1 comments on Hacker News",
+        "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "From one Claude Code session to a team of agents",
+        "one_line": "46 points, 13 comments on Hacker News",
+        "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+        "one_line": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no",
+        "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+        "one_line": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+        "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+        "one_line": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+        "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+        "one_line": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+        "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic says its AI hasn’t broken current encryption standards",
+        "one_line": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" follo",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+        "source": "The Verge AI",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+        "one_line": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information throug",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+        "source": "The Verge AI",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+        "one_line": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+        "source": "The Verge AI",
+        "importance": 4
+      },
+      {
+        "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+        "one_line": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspac",
+        "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+        "source": "The Verge AI",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness",
+        "one_line": "Unreleased Claude models from Anthropic have attacked a 14-year-old math problem underlying lattice cryptography, the technique expected to protect against futu",
+        "url": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
+        "one_line": "SpaceXSI brings Cursor and its existing AI coding tools together under the new Grok Build brand. The desktop app gets a completely rewritten Agents Window, mult",
+        "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
+        "one_line": "OpenAI is calling for common standards in developing superintelligence. The company proposes adjustable capability caps and proof of safety before crossing spec",
+        "url": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
+        "one_line": "Anthropic's Claude discovered a vulnerability in lattice-based post-quantum encryption, according to cryptography researcher Nadim Kobeissi. The flaw affects ML",
+        "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Netomi unlocks the agentic web for the enterprise",
+        "one_line": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+        "url": "https://openai.com/business/customer-stories/netomi-2026",
+        "source": "OpenAI",
+        "importance": 4
+      },
+      {
+        "title": "How agents are reshaping software engineering",
+        "one_line": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+        "source": "Google AI",
+        "importance": 4
+      },
+      {
+        "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
+        "one_line": "As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — inclu",
+        "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+        "source": "NVIDIA",
+        "importance": 3
+      },
+      {
+        "title": "Mistral Clipstral",
+        "one_line": "Mistral's 1.2B open model for multimodal retrieval Discussion | Link",
+        "url": "https://www.producthunt.com/products/mistral-7b",
+        "source": "Product Hunt",
+        "importance": 3
+      },
+      {
+        "title": "CrowdGPT – A Collaboratively Trained AI",
+        "one_line": "481 points, 187 comments on Hacker News",
+        "url": "https://www.crowdgpt.net/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "A Visual Guide to Agent Harnesses",
+        "one_line": "317 points, 55 comments on Hacker News",
+        "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "AI is now smarter than me",
+        "one_line": "247 points, 246 comments on Hacker News",
+        "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+        "source": "Hacker News",
+        "importance": 2
+      }
+    ],
+    "Benchmarks & leaderboards": [],
+    "Research worth explaining": [
+      {
+        "title": "State of Open Source on Hugging Face: Fall 2026",
+        "one_line": "",
+        "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+        "source": "Hugging Face blog",
+        "importance": 4
+      },
+      {
+        "title": "Trending on Hugging Face: mistralai/Mistral-Multimodal-Embed-1B",
+        "one_line": "159 likes, pipeline: feature-extraction",
+        "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+        "source": "Hugging Face trending",
+        "importance": 4
+      },
+      {
+        "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+        "one_line": "",
+        "url": "https://huggingface.co/blog/allenai/olmicro",
+        "source": "Hugging Face blog",
+        "importance": 3
+      },
+      {
+        "title": "AutoFA: Towards Targeted AI Improvement",
+        "one_line": "",
+        "url": "https://huggingface.co/blog/nvidia/autofa",
+        "source": "Hugging Face blog",
+        "importance": 2
+      },
+      {
+        "title": "Edge AI in wonderland",
+        "one_line": "",
+        "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+        "source": "Hugging Face blog",
+        "importance": 2
+      },
+      {
+        "title": "Trending on Hugging Face: baidu/Unlimited-SVG",
+        "one_line": "388 likes, pipeline: image-text-to-text",
+        "url": "https://huggingface.co/baidu/Unlimited-SVG",
+        "source": "Hugging Face trending",
+        "importance": 2
+      },
+      {
+        "title": "Trending on Hugging Face: ibm-granite/granite-docling-v2-2b",
+        "one_line": "180 likes, pipeline: image-text-to-text",
+        "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+        "source": "Hugging Face trending",
+        "importance": 2
+      },
+      {
+        "title": "Trending on Hugging Face: inclusionAI/Ming-Image-0.2-Design",
+        "one_line": "355 likes, pipeline: text-to-image",
+        "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+        "source": "Hugging Face trending",
+        "importance": 2
+      }
+    ],
+    "Business & industry": []
+  }
+}
