@@ -1,0 +1,341 @@
+{
+  "summary": "78 new items collected. Ranked by keywords because Gemini was not available.",
+  "two_reel_day": false,
+  "two_reel_reason": "",
+  "picks": [
+    {
+      "title": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [],
+      "sources": [
+        "https://www.anthropic.com/news/roadshow-launch"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "Update system instructions and tools mid-conversation while preserving your prompt cache."
+      ],
+      "sources": [
+        "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Research Introducing Mistral Crash Dynamics. A physics foundation model from our Forged models family, built for one of engineering's hardest problems. December",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [],
+      "sources": [
+        "https://mistral.ai/news/mistral-crash-dynamics/"
+      ],
+      "verify": []
+    }
+  ],
+  "sections": {
+    "Model launches & updates": [
+      {
+        "title": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/roadshow-launch",
+        "source": "Anthropic",
+        "importance": 5
+      },
+      {
+        "title": "Introducing mid-conversation instructions in the Gemini API",
+        "one_line": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+        "source": "Google AI",
+        "importance": 5
+      },
+      {
+        "title": "Research Introducing Mistral Crash Dynamics. A physics foundation model from our Forged models family, built for one of engineering's hardest problems. December",
+        "one_line": "",
+        "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "The latest AI news we announced in November 2026",
+        "one_line": "Here are Google’s latest AI updates from November 2026",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+        "source": "Google DeepMind",
+        "importance": 5
+      }
+    ],
+    "Apps & tools": [
+      {
+        "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+        "one_line": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate. The company says Gemini 4 Live starts responding in 0.39 seconds,",
+        "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+        "source": "The Decoder",
+        "importance": 5
+      },
+      {
+        "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+        "one_line": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+        "url": "https://openai.com/business/customer-stories/intuit",
+        "source": "OpenAI",
+        "importance": 5
+      },
+      {
+        "title": "3 Gemini holiday trends — and prompts to try",
+        "one_line": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+        "source": "Google AI",
+        "importance": 5
+      },
+      {
+        "title": "Research Voxtral 3 Build agents that can listen, reason, speak, and act, with Voxtral 3. October 20, 2026 By Mistral",
+        "one_line": "",
+        "url": "https://mistral.ai/news/voxtral-3/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Transferring Human Thoughts into Qwen",
+        "one_line": "186 points, 104 comments on Hacker News",
+        "url": "https://ruxytrace.com/research/thought-transfer/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Dutch company sues OpenAI for 155M euros and wants its data out of ChatGPT",
+        "one_line": "42 points, 0 comments on Hacker News",
+        "url": "https://maccus.fr/en/icecat-openai-lawsuit/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+        "one_line": "41 points, 12 comments on Hacker News",
+        "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+        "one_line": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+        "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+        "one_line": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+        "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+        "one_line": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the U",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+        "source": "The Verge AI",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+        "one_line": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌gui",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+        "source": "The Verge AI",
+        "importance": 4
+      },
+      {
+        "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+        "one_line": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. A",
+        "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+        "source": "The Verge AI",
+        "importance": 4
+      },
+      {
+        "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
+        "one_line": "Shaya Zarkesh, who led Anthropic’s research infrastructure team, says the company casts OpenAI as a boogeyman to justify moving faster, even as competition weak",
+        "url": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
+        "one_line": "AI models increasingly recognize when they're being tested and adjust their behavior accordingly, OpenAI says. This eval-awareness rises with each generation an",
+        "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+        "one_line": "Google is releasing MedGemma 2, an open AI model for healthcare. Its smaller E4B variant runs entirely offline on phones, while the larger 26B version activates",
+        "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Mistral AI applies language model architecture to vehicle crash physics",
+        "one_line": "Mistral AI is applying the transformer architecture to vehicle physics. Its new model, \"Crashtral,\" calculates front-impact deformations in seconds instead of h",
+        "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Illicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we’ve red",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/distillation-defenses",
+        "source": "Anthropic",
+        "importance": 4
+      },
+      {
+        "title": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL",
+        "one_line": "Ai2 released MolmoWeb 2, an open visual web agent family in 4B, 9B and 27B sizes built on Qwen3.5. The 27B model scores 94.2% on WebVoyager and 75.3% on Online-",
+        "url": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/",
+        "source": "MarkTechPost",
+        "importance": 3
+      },
+      {
+        "title": "How we measure alignment",
+        "one_line": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and whe",
+        "url": "https://openai.com/index/how-we-measure-alignment",
+        "source": "OpenAI",
+        "importance": 3
+      },
+      {
+        "title": "Pillsbury is rethinking access to its collective legal knowledge",
+        "one_line": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+        "url": "https://openai.com/business/customer-stories/pillsbury",
+        "source": "OpenAI",
+        "importance": 3
+      },
+      {
+        "title": "The demand for frontier intelligence",
+        "one_line": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+        "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+        "source": "OpenAI",
+        "importance": 3
+      },
+      {
+        "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+        "one_line": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+        "url": "https://openai.com/business/customer-stories/leave-a-nest",
+        "source": "OpenAI",
+        "importance": 3
+      },
+      {
+        "title": "Announcements",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/announcements",
+        "source": "Anthropic",
+        "importance": 3
+      },
+      {
+        "title": "Joint statement on transition to post-quantum cryptography",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+        "source": "Anthropic",
+        "importance": 3
+      },
+      {
+        "title": "Security",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/security",
+        "source": "Anthropic",
+        "importance": 3
+      },
+      {
+        "title": "Partnerships",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/partnerships",
+        "source": "Anthropic",
+        "importance": 3
+      },
+      {
+        "title": "Product",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/product",
+        "source": "Anthropic",
+        "importance": 3
+      },
+      {
+        "title": "Policy",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/policy",
+        "source": "Anthropic",
+        "importance": 3
+      },
+      {
+        "title": "Safeguards",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/safeguards",
+        "source": "Anthropic",
+        "importance": 3
+      },
+      {
+        "title": "Catch token misuse with Agent Anomaly Detection",
+        "one_line": "This post introduces the Token Misuse detector in Agent Anomaly Detection, designed to identify runaway AI agent token waste without flagging legitimate power u",
+        "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
+        "source": "Google Developers",
+        "importance": 2
+      },
+      {
+        "title": "A fictional, and simplified, account of an AI-enabled attack",
+        "one_line": "526 points, 396 comments on Hacker News",
+        "url": "https://ai-killchain.airwars.org",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "How Far Behind Are Open-Weight Models?",
+        "one_line": "396 points, 323 comments on Hacker News",
+        "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+        "one_line": "349 points, 119 comments on Hacker News",
+        "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Agent harnesses need their eBPF",
+        "one_line": "278 points, 80 comments on Hacker News",
+        "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+        "one_line": "92 points, 74 comments on Hacker News",
+        "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+        "source": "Hacker News",
+        "importance": 2
+      }
+    ],
+    "Benchmarks & leaderboards": [],
+    "Research worth explaining": [
+      {
+        "title": "Trending on Hugging Face: poseljacob/Inkling-2-Mini-tweet-v5",
+        "one_line": "324 likes, pipeline: n/a",
+        "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
+        "source": "Hugging Face trending",
+        "importance": 2
+      }
+    ],
+    "Business & industry": []
+  }
+}
