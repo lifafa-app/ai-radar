@@ -1,10 +1,10 @@
 {
-  "summary": "78 new items collected. Ranked by keywords because Gemini was not available.",
+  "summary": "32 new items collected. Ranked by keywords because Gemini was not available.",
   "two_reel_day": false,
   "two_reel_reason": "",
   "picks": [
     {
-      "title": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
       "hook": "",
       "angle": "",
@@ -13,12 +13,12 @@
       "length": "45-75s",
       "key_facts": [],
       "sources": [
-        "https://www.anthropic.com/news/roadshow-launch"
+        "https://huggingface.co/blog/qwen4"
       ],
       "verify": []
     },
     {
-      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "title": "Trending on Hugging Face: Qwen/Qwen4-35B-A3B",
       "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
       "hook": "",
       "angle": "",
@@ -26,316 +26,262 @@
       "theme": "dark",
       "length": "45-75s",
       "key_facts": [
-        "Update system instructions and tools mid-conversation while preserving your prompt cache."
+        "2864 likes, pipeline: image-text-to-text"
       ],
       "sources": [
-        "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+        "https://huggingface.co/Qwen/Qwen4-35B-A3B"
       ],
       "verify": []
     },
     {
-      "title": "Research Introducing Mistral Crash Dynamics. A physics foundation model from our Forged models family, built for one of engineering's hardest problems. December",
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
       "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
       "hook": "",
       "angle": "",
       "format": "news-short",
       "theme": "dark",
       "length": "45-75s",
-      "key_facts": [],
+      "key_facts": [
+        "238 points, 198 comments on Hacker News"
+      ],
       "sources": [
-        "https://mistral.ai/news/mistral-crash-dynamics/"
+        "https://futurism.com/artificial-intelligence/openai-financial-trouble"
       ],
       "verify": []
     }
   ],
   "sections": {
-    "Model launches & updates": [
-      {
-        "title": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
-        "one_line": "",
-        "url": "https://www.anthropic.com/news/roadshow-launch",
-        "source": "Anthropic",
-        "importance": 5
-      },
-      {
-        "title": "Introducing mid-conversation instructions in the Gemini API",
-        "one_line": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-        "source": "Google AI",
-        "importance": 5
-      },
-      {
-        "title": "Research Introducing Mistral Crash Dynamics. A physics foundation model from our Forged models family, built for one of engineering's hardest problems. December",
-        "one_line": "",
-        "url": "https://mistral.ai/news/mistral-crash-dynamics/",
-        "source": "Mistral",
-        "importance": 5
-      },
-      {
-        "title": "The latest AI news we announced in November 2026",
-        "one_line": "Here are Google’s latest AI updates from November 2026",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-        "source": "Google DeepMind",
-        "importance": 5
-      }
-    ],
+    "Model launches & updates": [],
     "Apps & tools": [
       {
-        "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
-        "one_line": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate. The company says Gemini 4 Live starts responding in 0.39 seconds,",
-        "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
-        "source": "The Decoder",
-        "importance": 5
-      },
-      {
-        "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-        "one_line": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-        "url": "https://openai.com/business/customer-stories/intuit",
-        "source": "OpenAI",
-        "importance": 5
-      },
-      {
-        "title": "3 Gemini holiday trends — and prompts to try",
-        "one_line": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-        "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-        "source": "Google AI",
-        "importance": 5
-      },
-      {
-        "title": "Research Voxtral 3 Build agents that can listen, reason, speak, and act, with Voxtral 3. October 20, 2026 By Mistral",
-        "one_line": "",
-        "url": "https://mistral.ai/news/voxtral-3/",
-        "source": "Mistral",
-        "importance": 5
-      },
-      {
-        "title": "Transferring Human Thoughts into Qwen",
-        "one_line": "186 points, 104 comments on Hacker News",
-        "url": "https://ruxytrace.com/research/thought-transfer/",
+        "title": "Personal Finance in Claude",
+        "one_line": "176 points, 170 comments on Hacker News",
+        "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
         "source": "Hacker News",
         "importance": 4
       },
       {
-        "title": "Dutch company sues OpenAI for 155M euros and wants its data out of ChatGPT",
-        "one_line": "42 points, 0 comments on Hacker News",
-        "url": "https://maccus.fr/en/icecat-openai-lawsuit/",
+        "title": "Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit",
+        "one_line": "46 points, 17 comments on Hacker News",
+        "url": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
         "source": "Hacker News",
         "importance": 4
       },
       {
-        "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-        "one_line": "41 points, 12 comments on Hacker News",
-        "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-        "source": "Hacker News",
-        "importance": 4
-      },
-      {
-        "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-        "one_line": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-        "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-        "source": "TechCrunch AI",
-        "importance": 4
-      },
-      {
-        "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-        "one_line": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-        "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-        "source": "TechCrunch AI",
-        "importance": 4
-      },
-      {
-        "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-        "one_line": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the U",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-        "source": "The Verge AI",
-        "importance": 4
-      },
-      {
-        "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-        "one_line": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌gui",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-        "source": "The Verge AI",
-        "importance": 4
-      },
-      {
-        "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-        "one_line": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. A",
-        "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-        "source": "The Verge AI",
-        "importance": 4
-      },
-      {
-        "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
-        "one_line": "Shaya Zarkesh, who led Anthropic’s research infrastructure team, says the company casts OpenAI as a boogeyman to justify moving faster, even as competition weak",
-        "url": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
+        "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+        "one_line": "Qwen has released Qwen4-35B-A3B, an open language model with image processing that uses the flagship Qwen4-Max architecture with only 3 billion of its 35 billio",
+        "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
         "source": "The Decoder",
         "importance": 4
       },
       {
-        "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
-        "one_line": "AI models increasingly recognize when they're being tested and adjust their behavior accordingly, OpenAI says. This eval-awareness rises with each generation an",
-        "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
-        "source": "The Decoder",
-        "importance": 4
-      },
-      {
-        "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
-        "one_line": "Google is releasing MedGemma 2, an open AI model for healthcare. Its smaller E4B variant runs entirely offline on phones, while the larger 26B version activates",
-        "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
-        "source": "The Decoder",
-        "importance": 4
-      },
-      {
-        "title": "Mistral AI applies language model architecture to vehicle crash physics",
-        "one_line": "Mistral AI is applying the transformer architecture to vehicle physics. Its new model, \"Crashtral,\" calculates front-impact deformations in seconds instead of h",
-        "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
-        "source": "The Decoder",
-        "importance": 4
-      },
-      {
-        "title": "Illicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we’ve red",
-        "one_line": "",
-        "url": "https://www.anthropic.com/news/distillation-defenses",
-        "source": "Anthropic",
-        "importance": 4
-      },
-      {
-        "title": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL",
-        "one_line": "Ai2 released MolmoWeb 2, an open visual web agent family in 4B, 9B and 27B sizes built on Qwen3.5. The 27B model scores 94.2% on WebVoyager and 75.3% on Online-",
-        "url": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/",
+        "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
+        "one_line": "Alibaba's Qwen team released Qwen4-35B-A3B, an Apache 2.0 open-weight MoE model with 3B active parameters, native 1M-token context and text, image and video inp",
+        "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
         "source": "MarkTechPost",
         "importance": 3
       },
       {
-        "title": "How we measure alignment",
-        "one_line": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and whe",
-        "url": "https://openai.com/index/how-we-measure-alignment",
-        "source": "OpenAI",
+        "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
+        "one_line": "Google released MedGemma 2, an open-weight medical model built on Gemma 4. The 26B MoE scores 86.3 on MedAgentBench, while the E4B version runs offline on phone",
+        "url": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
+        "source": "MarkTechPost",
         "importance": 3
       },
       {
-        "title": "Pillsbury is rethinking access to its collective legal knowledge",
-        "one_line": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-        "url": "https://openai.com/business/customer-stories/pillsbury",
-        "source": "OpenAI",
+        "title": "Dots for ChatGPT Plus",
+        "one_line": "Your always-on AI agent now available on ChatGPT Plus Discussion | Link",
+        "url": "https://www.producthunt.com/products/dots-by-openai",
+        "source": "Product Hunt",
         "importance": 3
       },
       {
-        "title": "The demand for frontier intelligence",
-        "one_line": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-        "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-        "source": "OpenAI",
-        "importance": 3
-      },
-      {
-        "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-        "one_line": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-        "url": "https://openai.com/business/customer-stories/leave-a-nest",
-        "source": "OpenAI",
-        "importance": 3
-      },
-      {
-        "title": "Announcements",
-        "one_line": "",
-        "url": "https://www.anthropic.com/news/announcements",
-        "source": "Anthropic",
-        "importance": 3
-      },
-      {
-        "title": "Joint statement on transition to post-quantum cryptography",
-        "one_line": "",
-        "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-        "source": "Anthropic",
-        "importance": 3
-      },
-      {
-        "title": "Security",
-        "one_line": "",
-        "url": "https://www.anthropic.com/news/security",
-        "source": "Anthropic",
-        "importance": 3
-      },
-      {
-        "title": "Partnerships",
-        "one_line": "",
-        "url": "https://www.anthropic.com/news/partnerships",
-        "source": "Anthropic",
-        "importance": 3
-      },
-      {
-        "title": "Product",
-        "one_line": "",
-        "url": "https://www.anthropic.com/news/product",
-        "source": "Anthropic",
-        "importance": 3
-      },
-      {
-        "title": "Policy",
-        "one_line": "",
-        "url": "https://www.anthropic.com/news/policy",
-        "source": "Anthropic",
-        "importance": 3
-      },
-      {
-        "title": "Safeguards",
-        "one_line": "",
-        "url": "https://www.anthropic.com/news/safeguards",
-        "source": "Anthropic",
-        "importance": 3
-      },
-      {
-        "title": "Catch token misuse with Agent Anomaly Detection",
-        "one_line": "This post introduces the Token Misuse detector in Agent Anomaly Detection, designed to identify runaway AI agent token waste without flagging legitimate power u",
-        "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
-        "source": "Google Developers",
-        "importance": 2
-      },
-      {
-        "title": "A fictional, and simplified, account of an AI-enabled attack",
-        "one_line": "526 points, 396 comments on Hacker News",
-        "url": "https://ai-killchain.airwars.org",
+        "title": "I quit big tech to build with AI",
+        "one_line": "625 points, 300 comments on Hacker News",
+        "url": "https://drawsolve.com/blog/building-with-ai",
         "source": "Hacker News",
         "importance": 2
       },
       {
-        "title": "How Far Behind Are Open-Weight Models?",
-        "one_line": "396 points, 323 comments on Hacker News",
-        "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+        "title": "Intellectual Debt After Generative AI",
+        "one_line": "186 points, 164 comments on Hacker News",
+        "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
         "source": "Hacker News",
         "importance": 2
       },
       {
-        "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
-        "one_line": "349 points, 119 comments on Hacker News",
-        "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+        "title": "Honeypots that hack the hacking agent back",
+        "one_line": "103 points, 26 comments on Hacker News",
+        "url": "https://github.com/NebuSec/ArtexPot",
         "source": "Hacker News",
         "importance": 2
       },
       {
-        "title": "Agent harnesses need their eBPF",
-        "one_line": "278 points, 80 comments on Hacker News",
-        "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+        "title": "Giant methane cloud spotted in gas supply fueling xAI data center",
+        "one_line": "45 points, 13 comments on Hacker News",
+        "url": "https://blog.datadesk.eco/p/xai-data-centre-methane",
         "source": "Hacker News",
         "importance": 2
       },
       {
-        "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
-        "one_line": "92 points, 74 comments on Hacker News",
-        "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
-        "source": "Hacker News",
+        "title": "Rumors of the encryption AI apocalypse keep coming",
+        "one_line": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitco",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+        "source": "The Verge AI",
         "importance": 2
+      },
+      {
+        "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+        "one_line": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering ta",
+        "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+        "source": "Simon Willison",
+        "importance": 1
+      },
+      {
+        "title": "datasette-graphql 3.1a0",
+        "one_line": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-",
+        "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+        "source": "Simon Willison",
+        "importance": 1
+      },
+      {
+        "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+        "one_line": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affai",
+        "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+        "source": "TechCrunch AI",
+        "importance": 1
+      },
+      {
+        "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+        "one_line": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecutio",
+        "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+        "source": "TechCrunch AI",
+        "importance": 1
+      },
+      {
+        "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+        "one_line": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+        "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+        "source": "TechCrunch AI",
+        "importance": 1
+      },
+      {
+        "title": "Silicon Valley, is this your king?",
+        "one_line": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do with",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+        "source": "The Verge AI",
+        "importance": 1
+      },
+      {
+        "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
+        "one_line": "MiniMax released M4, a 2.74T-parameter open-weight MoE model with 66B active parameters and a 1M-token context. It offloads KV cache to SSDs, costs $0.80/$3.10 ",
+        "url": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
+        "source": "MarkTechPost",
+        "importance": 1
+      },
+      {
+        "title": "Ripply Notes",
+        "one_line": "Sticky notes for your ChatGPT, Claude and Gemini chats Discussion | Link",
+        "url": "https://www.producthunt.com/products/ripply-notes",
+        "source": "Product Hunt",
+        "importance": 1
+      },
+      {
+        "title": "Chrupio",
+        "one_line": "Records Slack huddles, knows voices, runs on Claude Code Discussion | Link",
+        "url": "https://www.producthunt.com/products/chrupio",
+        "source": "Product Hunt",
+        "importance": 1
+      },
+      {
+        "title": "Daymoon",
+        "one_line": "Can ChatGPT read your docs? Find out and fix what it can't Discussion | Link",
+        "url": "https://www.producthunt.com/products/daymoon",
+        "source": "Product Hunt",
+        "importance": 1
+      },
+      {
+        "title": "1send",
+        "one_line": "Let your app, or your AI agent, send email in one call Discussion | Link",
+        "url": "https://www.producthunt.com/products/1send",
+        "source": "Product Hunt",
+        "importance": 1
+      },
+      {
+        "title": "Thren",
+        "one_line": "AI agents that reason over your team's real knowledge Discussion | Link",
+        "url": "https://www.producthunt.com/products/thren",
+        "source": "Product Hunt",
+        "importance": 1
+      },
+      {
+        "title": "Experiential Observability",
+        "one_line": "Agent first observability Discussion | Link",
+        "url": "https://www.producthunt.com/products/experiential-labs",
+        "source": "Product Hunt",
+        "importance": 1
+      },
+      {
+        "title": "Loupe",
+        "one_line": "Point at your Mac app. Your agent fixes it. Discussion | Link",
+        "url": "https://www.producthunt.com/products/loupe-7",
+        "source": "Product Hunt",
+        "importance": 1
+      },
+      {
+        "title": "Propello",
+        "one_line": "Build with Claude, Codex or Gemini. Launch apps for $8/mo. Discussion | Link",
+        "url": "https://www.producthunt.com/products/propello-2",
+        "source": "Product Hunt",
+        "importance": 1
+      },
+      {
+        "title": "Trotta Mail",
+        "one_line": "Email for AI agents, screened before they read it Discussion | Link",
+        "url": "https://www.producthunt.com/products/trotta",
+        "source": "Product Hunt",
+        "importance": 1
       }
     ],
     "Benchmarks & leaderboards": [],
     "Research worth explaining": [
       {
-        "title": "Trending on Hugging Face: poseljacob/Inkling-2-Mini-tweet-v5",
-        "one_line": "324 likes, pipeline: n/a",
-        "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
+        "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+        "one_line": "",
+        "url": "https://huggingface.co/blog/qwen4",
+        "source": "Hugging Face blog",
+        "importance": 4
+      },
+      {
+        "title": "Trending on Hugging Face: Qwen/Qwen4-35B-A3B",
+        "one_line": "2864 likes, pipeline: image-text-to-text",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "source": "Hugging Face trending",
+        "importance": 4
+      },
+      {
+        "title": "Trending on Hugging Face: unsloth/Qwen4-35B-A3B-GGUF",
+        "one_line": "834 likes, pipeline: image-text-to-text",
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
         "source": "Hugging Face trending",
         "importance": 2
       }
     ],
-    "Business & industry": []
+    "Business & industry": [
+      {
+        "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+        "one_line": "238 points, 198 comments on Hacker News",
+        "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
+        "one_line": "OpenAI is missing its internal revenue forecast by nearly 20 percent. Its annualized revenue has stalled at $50 billion, mainly because of GPT-6.2's weak launch",
+        "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+        "source": "The Decoder",
+        "importance": 4
+      }
+    ]
   }
 }
