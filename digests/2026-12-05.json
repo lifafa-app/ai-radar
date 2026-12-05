@@ -1,0 +1,338 @@
+{
+  "summary": "168 new items collected. Ranked by keywords because Gemini was not available.",
+  "two_reel_day": false,
+  "two_reel_reason": "",
+  "picks": [
+    {
+      "title": "Company Mistral raises €3B to make sovereign, open-weight AI the technology frontier Mistral today announced that it has raised €3 billion in a Series D funding",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [],
+      "sources": [
+        "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Solutions Introducing Shieldstral. August 4, 2026 By Mistral",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [],
+      "sources": [
+        "https://mistral.ai/news/shieldstral/"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Research Introducing Robostral Navigate Robostral Navigate, our first model built for embodied navigation. July 8, 2026 By Mistral",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [],
+      "sources": [
+        "https://mistral.ai/news/robostral-navigate/"
+      ],
+      "verify": []
+    }
+  ],
+  "sections": {
+    "Model launches & updates": [
+      {
+        "title": "Company Mistral raises €3B to make sovereign, open-weight AI the technology frontier Mistral today announced that it has raised €3 billion in a Series D funding",
+        "one_line": "",
+        "url": "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Solutions Introducing Shieldstral. August 4, 2026 By Mistral",
+        "one_line": "",
+        "url": "https://mistral.ai/news/shieldstral/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Research Introducing Robostral Navigate Robostral Navigate, our first model built for embodied navigation. July 8, 2026 By Mistral",
+        "one_line": "",
+        "url": "https://mistral.ai/news/robostral-navigate/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Research Introducing Mistral OCR 4 State of the art document intelligence model. June 23, 2026 By Mistral",
+        "one_line": "",
+        "url": "https://mistral.ai/news/ocr-4/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Product Introducing Search Toolkit Production search pipelines, anywhere. May 28, 2026 By Mistral",
+        "one_line": "",
+        "url": "https://mistral.ai/news/search-toolkit/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Solutions Introducing physics AI at Mistral: the foundation for engineering acceleration. A new class of AI models that predict the behavior of physical systems",
+        "one_line": "",
+        "url": "https://mistral.ai/news/introducing-physics-ai-at-mistral/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Product Remote agents in Vibe. Powered by Mistral Medium 3.5. Introducing Mistral Medium 3.5, remote coding agents in Vibe, plus new Work mode in Le Chat for co",
+        "one_line": "",
+        "url": "https://mistral.ai/news/vibe-remote-agents-mistral-medium-3-5/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Research Introducing Mistral Small 4 March 16, 2026 By Mistral",
+        "one_line": "",
+        "url": "https://mistral.ai/news/mistral-small-4/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Research Leanstral: Open-Source foundation for trustworthy vibe-coding March 16, 2026 By Mistral",
+        "one_line": "",
+        "url": "https://mistral.ai/news/leanstral/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Research Introducing Mistral OCR 3 December 17, 2025 By Mistral",
+        "one_line": "",
+        "url": "https://mistral.ai/news/mistral-ocr-3/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Research Introducing: Devstral 2 and Mistral Vibe CLI. December 9, 2025 By Mistral",
+        "one_line": "",
+        "url": "https://mistral.ai/news/devstral-2-vibe-cli/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Research Introducing Mistral 3 December 2, 2025 By Mistral",
+        "one_line": "",
+        "url": "https://mistral.ai/news/mistral-3/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Product Introducing Mistral Studio. October 24, 2025 By Mistral",
+        "one_line": "",
+        "url": "https://mistral.ai/news/ai-studio/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Research Announcing Codestral 25.08 and the Complete Mistral Coding Stack for Enterprise July 30, 2025 By Mistral",
+        "one_line": "",
+        "url": "https://mistral.ai/news/codestral-25-08/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Solutions Announcing AI for Citizens July 3, 2025 By Mistral",
+        "one_line": "",
+        "url": "https://mistral.ai/news/ai-for-citizens/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Product Introducing Mistral Code June 4, 2025 By Mistral",
+        "one_line": "",
+        "url": "https://mistral.ai/news/mistral-code/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Product Introducing Le Chat Enterprise May 7, 2025 By Mistral",
+        "one_line": "",
+        "url": "https://mistral.ai/news/le-chat-enterprise/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Research Announcing Pixtral 12B September 17, 2024 By Mistral team",
+        "one_line": "",
+        "url": "https://mistral.ai/news/pixtral-12b/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Read post : Introducing Grok 4.7",
+        "one_line": "",
+        "url": "https://x.ai/news/grok-4-7",
+        "source": "xAI",
+        "importance": 5
+      },
+      {
+        "title": "Product Mar 17, 2024 Open Release of Grok-1",
+        "one_line": "",
+        "url": "https://x.ai/news/grok-os",
+        "source": "xAI",
+        "importance": 5
+      },
+      {
+        "title": "Product Aug 13, 2024 Grok-2 Beta Release",
+        "one_line": "",
+        "url": "https://x.ai/news/grok-2",
+        "source": "xAI",
+        "importance": 5
+      },
+      {
+        "title": "Product Jul 16, 2026 Introducing Grok 4.5",
+        "one_line": "",
+        "url": "https://x.ai/news/grok-4-5",
+        "source": "xAI",
+        "importance": 5
+      },
+      {
+        "title": "Product Aug 12, 2026 Introducing Grok 4.6",
+        "one_line": "",
+        "url": "https://x.ai/news/grok-4-6",
+        "source": "xAI",
+        "importance": 5
+      },
+      {
+        "title": "Product Jul 29, 2026 Introducing Grok Voice 2.0",
+        "one_line": "",
+        "url": "https://x.ai/news/grok-voice-think-fast-2",
+        "source": "xAI",
+        "importance": 5
+      },
+      {
+        "title": "Product Nov 3, 2023 Announcing Grok",
+        "one_line": "",
+        "url": "https://x.ai/news/grok",
+        "source": "xAI",
+        "importance": 5
+      },
+      {
+        "title": "Product Introducing Forge Today, we’re introducing Forge, a system for enterprises to build frontier-grade AI models grounded in their proprietary knowledge. Ma",
+        "one_line": "",
+        "url": "https://mistral.ai/news/forge/",
+        "source": "Mistral",
+        "importance": 5
+      }
+    ],
+    "Apps & tools": [
+      {
+        "title": "Dr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
+        "source": "Anthropic",
+        "importance": 5
+      },
+      {
+        "title": "Company Mistral Advances AI for Engineering with NVIDIA Mistral is collaborating with NVIDIA to develop a new generation of AI-native engineering workflows powe",
+        "one_line": "",
+        "url": "https://mistral.ai/news/mistral-nvidia-ai-for-industrial-engineering/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Company Hallo, Deutschland! Mistral Opens German Hub in Munich to Advance Industrial AI in Europe’s Largest Economy September 28, 2026 By Mistral",
+        "one_line": "",
+        "url": "https://mistral.ai/news/hallo-deutschland/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Company Mistral and Mozilla are bringing open, private and multilingual AI to your web browser Mozilla and Mistral are partnering to bring open, private and mul",
+        "one_line": "",
+        "url": "https://mistral.ai/news/mistral-x-mozilla/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Company Cloudera and Mistral Partner to Bring Specialized, Sovereign Intelligence to Enterprise Data September 10, 2026 By Mistral",
+        "one_line": "",
+        "url": "https://mistral.ai/news/mistral-x-cloudera/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Company Mistral x HUMAIN August 24, 2026 By Mistral",
+        "one_line": "",
+        "url": "https://mistral.ai/news/mistral-x-humain/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Company In-region inference, open models, and new European infrastructure for sovereign AI. Mistral is bringing together the inference infrastructure, open mode",
+        "one_line": "",
+        "url": "https://mistral.ai/news/regional-inference-open-models-new-compute/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Research Leanstral 1.5: Proof Abundance for All July 2, 2026 By Leanstral Team at Mistral",
+        "one_line": "",
+        "url": "https://mistral.ai/news/leanstral-1-5/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Engineering Bringing more control over your connectors June 24, 2026 By Mistral",
+        "one_line": "",
+        "url": "https://mistral.ai/news/more-control-over-connectors/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Company AI Now Summit 2026 Innovations for global enterprises solving the world’s hardest problems. May 28, 2026 By Mistral",
+        "one_line": "",
+        "url": "https://mistral.ai/news/ai-now-summit-2026/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Research Physics AI research that’s shaping the industry. Published breakthroughs pushing the state of the art. May 27, 2026 By Mistral",
+        "one_line": "",
+        "url": "https://mistral.ai/news/physics-ai-research/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Company Emmi joins Mistral to accelerate the AI-native industry May 23, 2026 By Mistral",
+        "one_line": "",
+        "url": "https://mistral.ai/news/accelerate-ai-native-industry/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Product Workflows for work that runs the business Workflows is now in public preview. April 27, 2026 By Mistral",
+        "one_line": "",
+        "url": "https://mistral.ai/news/workflows/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Engineering Spaces: A CLI Built for Humans and Agents March 31, 2026 By Mistral",
+        "one_line": "",
+        "url": "https://mistral.ai/news/spaces/",
+        "source": "Mistral",
+        "importance": 5
+      }
+    ],
+    "Benchmarks & leaderboards": [],
+    "Research worth explaining": [],
+    "Business & industry": []
+  }
+}
