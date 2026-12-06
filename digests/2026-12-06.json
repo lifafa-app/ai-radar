@@ -1,0 +1,334 @@
+{
+  "summary": "39 new items collected. Ranked by keywords because Gemini was not available.",
+  "two_reel_day": false,
+  "two_reel_reason": "",
+  "picks": [
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+      ],
+      "sources": [
+        "https://openai.com/index/joint-statement-recent-advances-cryptography"
+      ],
+      "verify": []
+    },
+    {
+      "title": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unrelease",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [],
+      "sources": [
+        "https://www.anthropic.com/news/joint-statement-cryptography"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Read post : Introducing the SpaceX Super Intelligence Partner Network",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [],
+      "sources": [
+        "https://x.ai/news/partnernetworkannouncement"
+      ],
+      "verify": []
+    }
+  ],
+  "sections": {
+    "Model launches & updates": [
+      {
+        "title": "Read post : Introducing the SpaceX Super Intelligence Partner Network",
+        "one_line": "",
+        "url": "https://x.ai/news/partnernetworkannouncement",
+        "source": "xAI",
+        "importance": 5
+      }
+    ],
+    "Apps & tools": [
+      {
+        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "one_line": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "source": "OpenAI",
+        "importance": 5
+      },
+      {
+        "title": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unrelease",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "source": "Anthropic",
+        "importance": 5
+      },
+      {
+        "title": "Quoting Joint statement from OpenAI and Anthropic",
+        "one_line": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the",
+        "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+        "source": "Simon Willison",
+        "importance": 4
+      },
+      {
+        "title": "Mistral Vibe: The coding agent for chonky codebases",
+        "one_line": "345 points, 121 comments on Hacker News",
+        "url": "https://mistral.ai/products/vibe/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic is not living up to its ideals",
+        "one_line": "316 points, 213 comments on Hacker News",
+        "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Claude refuses to share information on Dario Amodei's wife",
+        "one_line": "155 points, 82 comments on Hacker News",
+        "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI mcpfs: MCP Filesystem Tools",
+        "one_line": "120 points, 58 comments on Hacker News",
+        "url": "https://github.com/openai/mcpfs",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "I gave Claude a $100 drone and some instructions",
+        "one_line": "69 points, 17 comments on Hacker News",
+        "url": "https://oleksgorpynich.com/blog/claude-drone",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Nepotism at Anthropic",
+        "one_line": "48 points, 18 comments on Hacker News",
+        "url": "https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+        "one_line": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+        "one_line": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These fla",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+        "source": "The Verge AI",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+        "one_line": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet ",
+        "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+        "one_line": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened saf",
+        "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+        "one_line": "As OpenAI and Anthropic debate shared limits on increasingly powerful AI models, Anthropic has followed OpenAI in publishing its internal pretraining loss curve",
+        "url": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
+        "one_line": "Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question. OpenA",
+        "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
+        "one_line": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first",
+        "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
+        "one_line": "Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competit",
+        "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "We’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platfo",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+        "source": "Anthropic",
+        "importance": 4
+      },
+      {
+        "title": "Today, we’re inviting members of the life sciences community to apply to work with us on special projects.",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+        "source": "Anthropic",
+        "importance": 3
+      },
+      {
+        "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+        "one_line": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette",
+        "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+        "source": "Simon Willison",
+        "importance": 2
+      },
+      {
+        "title": "datasette-llm 0.2a0",
+        "one_line": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datas",
+        "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+        "source": "Simon Willison",
+        "importance": 2
+      },
+      {
+        "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+        "one_line": "169 points, 62 comments on Hacker News",
+        "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "The bitter lesson for agent memory",
+        "one_line": "155 points, 50 comments on Hacker News",
+        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+        "one_line": "125 points, 49 comments on Hacker News",
+        "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+        "one_line": "79 points, 11 comments on Hacker News",
+        "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+        "one_line": "56 points, 5 comments on Hacker News",
+        "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+        "one_line": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      },
+      {
+        "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+        "one_line": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the deve",
+        "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
+        "one_line": "DoorDash has disclosed a breach in which hackers used AI tools to access user data in the US, Canada, Australia, and New Zealand. Names, email addresses, and de",
+        "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
+        "one_line": "YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists. A new tool also detects AI cop",
+        "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+        "one_line": "Chinese AI company Minimax released M4, a new AI model for text and images that matches Kimi K3.1 Pro in benchmarks at less than half the cost, and it runs on H",
+        "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "Quoting Lawrence Lessig",
+        "one_line": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. ",
+        "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+        "source": "Simon Willison",
+        "importance": 1
+      },
+      {
+        "title": "Jensen Huang does not recall",
+        "one_line": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+        "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+        "source": "TechCrunch AI",
+        "importance": 1
+      },
+      {
+        "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+        "one_line": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+        "source": "The Verge AI",
+        "importance": 1
+      },
+      {
+        "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+        "one_line": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company buildi",
+        "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+        "source": "The Verge AI",
+        "importance": 1
+      },
+      {
+        "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+        "one_line": "Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and gauge networ",
+        "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+        "source": "MarkTechPost",
+        "importance": 1
+      }
+    ],
+    "Benchmarks & leaderboards": [],
+    "Research worth explaining": [
+      {
+        "title": "Trending on Hugging Face: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "one_line": "751 likes, pipeline: image-text-to-text",
+        "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "source": "Hugging Face trending",
+        "importance": 2
+      },
+      {
+        "title": "Trending on Hugging Face: orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+        "one_line": "429 likes, pipeline: text-generation",
+        "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+        "source": "Hugging Face trending",
+        "importance": 2
+      }
+    ],
+    "Business & industry": []
+  }
+}
