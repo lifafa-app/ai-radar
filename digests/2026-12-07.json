@@ -1,0 +1,245 @@
+{
+  "summary": "26 new items collected. Ranked by keywords because Gemini was not available.",
+  "two_reel_day": false,
+  "two_reel_reason": "",
+  "picks": [
+    {
+      "title": "Barclays, the British universal bank, is expanding its strategic collaboration with Anthropic to integrate secure, enterprise-grade AI systems across its global",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [],
+      "sources": [
+        "https://www.anthropic.com/news/barclays-scales-claude"
+      ],
+      "verify": []
+    },
+    {
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "340 points, 194 comments on Hacker News"
+      ],
+      "sources": [
+        "https://twitter.com/ns123abc/status/2128911006709457268"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "215 points, 53 comments on Hacker News"
+      ],
+      "sources": [
+        "https://twitter.com/game00dev/status/2129709935953076495"
+      ],
+      "verify": []
+    }
+  ],
+  "sections": {
+    "Model launches & updates": [],
+    "Apps & tools": [
+      {
+        "title": "Barclays, the British universal bank, is expanding its strategic collaboration with Anthropic to integrate secure, enterprise-grade AI systems across its global",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/barclays-scales-claude",
+        "source": "Anthropic",
+        "importance": 5
+      },
+      {
+        "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+        "one_line": "340 points, 194 comments on Hacker News",
+        "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+        "one_line": "215 points, 53 comments on Hacker News",
+        "url": "https://twitter.com/game00dev/status/2129709935953076495",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Less news coverage pushed Claude users to seek more voting guidance",
+        "one_line": "About 10 percent of US conversations on Claude.ai touched on politics on Election Day, the highest share Anthropic had seen during a US election. The less news ",
+        "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+        "one_line": "An OpenAI AI model reportedly disproved the generalized Poincaré conjecture, another Millennium Prize Problem. One proof approach has already been verified in t",
+        "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "LLM UI smells and how to avoid them",
+        "one_line": "820 points, 290 comments on Hacker News",
+        "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "NSA weighing restrictions on AI-powered cryptography work",
+        "one_line": "204 points, 193 comments on Hacker News",
+        "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "StudyBolt – Every AI study tool combined into one platform",
+        "one_line": "102 points, 0 comments on Hacker News",
+        "url": "https://studybolt.ai/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Learnings from running an LLM honeypot network",
+        "one_line": "84 points, 14 comments on Hacker News",
+        "url": "https://vectoral.com/blog/llm-honeypot-network",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+        "one_line": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+        "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      },
+      {
+        "title": "Apple could build an App Store for AI agents",
+        "one_line": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that t",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+        "source": "The Verge AI",
+        "importance": 2
+      },
+      {
+        "title": "YouTube is demonetizing AI music",
+        "one_line": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to r",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+        "source": "The Verge AI",
+        "importance": 2
+      },
+      {
+        "title": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
+        "one_line": "Geoffrey Hinton based his viral 2016 prediction that AI would replace radiologists on one former PhD student who spent most of his time looking at scans and did",
+        "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "Pangram's own CEO says people trust the AI detector more than they should",
+        "one_line": "Even Pangram CEO Max Spero says the detector isn't perfectly accurate. Its weakest spot is mixed human-AI writing, where it got the classification right only 65",
+        "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "AI models may be building Plato's vision of one shared factual world",
+        "one_line": "Stanford researchers transferred internal signals between 12 language models from eight families without retraining them. A simple mathematical transformation l",
+        "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+        "one_line": "Ai2 trained its DR Tulu 2 research agent in a search environment that cost $17.52 to build instead of paying for a commercial search API. With just 4 billion pa",
+        "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+        "one_line": "Amazon released Chronos-3, an Apache 2.0 time series foundation model family from 25M to 1.5B parameters. It forecasts zero-shot with 32K context and can be ste",
+        "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
+        "source": "MarkTechPost",
+        "importance": 2
+      },
+      {
+        "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+        "one_line": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live ins",
+        "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+        "source": "Simon Willison",
+        "importance": 1
+      },
+      {
+        "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+        "one_line": "This was probably inevitable.",
+        "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+        "source": "TechCrunch AI",
+        "importance": 1
+      },
+      {
+        "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+        "one_line": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+        "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+        "source": "TechCrunch AI",
+        "importance": 1
+      },
+      {
+        "title": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
+        "one_line": "The Clay Mathematics Institute calls Anthropic researcher Levent Alpöge’s formally verified proof of the Riemann hypothesis historic but is holding off on award",
+        "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+        "source": "The Decoder",
+        "importance": 1
+      }
+    ],
+    "Benchmarks & leaderboards": [],
+    "Research worth explaining": [
+      {
+        "title": "Trending on Hugging Face: ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "one_line": "573 likes, pipeline: text-generation",
+        "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "source": "Hugging Face trending",
+        "importance": 2
+      },
+      {
+        "title": "Trending on Hugging Face: strata-engine/Qwen4-35B-A3B-Strata",
+        "one_line": "308 likes, pipeline: text-generation",
+        "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+        "source": "Hugging Face trending",
+        "importance": 2
+      },
+      {
+        "title": "Trending on Hugging Face: sliderforthewin/Looped-Qwen4-35B-A3B",
+        "one_line": "245 likes, pipeline: n/a",
+        "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
+        "source": "Hugging Face trending",
+        "importance": 2
+      },
+      {
+        "title": "Trending on Hugging Face: google/medgemma-2-E4B-it",
+        "one_line": "325 likes, pipeline: any-to-any",
+        "url": "https://huggingface.co/google/medgemma-2-E4B-it",
+        "source": "Hugging Face trending",
+        "importance": 2
+      }
+    ],
+    "Business & industry": [
+      {
+        "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "one_line": "Anything is recommending that its app-building customers migrate to rival Replit.",
+        "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      }
+    ]
+  }
+}
