@@ -1,0 +1,343 @@
+{
+  "summary": "53 new items collected. Ranked by keywords because Gemini was not available.",
+  "two_reel_day": false,
+  "two_reel_reason": "",
+  "picks": [
+    {
+      "title": "Anthropic is investing $100 million in Claude Frontier Academy to train 10,000 Frontier Deployed Engineers by the end of 2027, with cohorts from Accenture, Bain",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [],
+      "sources": [
+        "https://www.anthropic.com/news/claude-frontier-academy"
+      ],
+      "verify": []
+    },
+    {
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider D"
+      ],
+      "sources": [
+        "https://simonwillison.net/2026/Dec/7/llm/"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "108 points, 36 comments on Hacker News"
+      ],
+      "sources": [
+        "https://www.doubleai.com/research/gb300-speed-on-b200-hardware"
+      ],
+      "verify": []
+    }
+  ],
+  "sections": {
+    "Model launches & updates": [],
+    "Apps & tools": [
+      {
+        "title": "Anthropic is investing $100 million in Claude Frontier Academy to train 10,000 Frontier Deployed Engineers by the end of 2027, with cohorts from Accenture, Bain",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/claude-frontier-academy",
+        "source": "Anthropic",
+        "importance": 5
+      },
+      {
+        "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+        "one_line": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series ",
+        "url": "https://simonwillison.net/2026/Dec/7/llm/",
+        "source": "Simon Willison",
+        "importance": 4
+      },
+      {
+        "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+        "one_line": "108 points, 36 comments on Hacker News",
+        "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+        "one_line": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of",
+        "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+        "one_line": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an anno",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+        "source": "The Verge AI",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
+        "one_line": "Anthropic CEO Dario Amodei writes that an investor made \"mafia-style\" threats in 2024 to pressure the company to oppose California's SB 1047 outright. By his ac",
+        "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+        "one_line": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+        "source": "Google AI",
+        "importance": 4
+      },
+      {
+        "title": "Cohere updates its open source transcription model, launches a nano version",
+        "one_line": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+        "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+        "source": "TechCrunch AI",
+        "importance": 3
+      },
+      {
+        "title": "Migrate your Microsoft Copilot agents to AWS Quick",
+        "one_line": "If you have built agents in Microsoft Copilot, that investment doesn't have to be stranded when you move to AWS Quick. This post shows how to use the Agent To Q",
+        "url": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/",
+        "source": "AWS Machine Learning",
+        "importance": 3
+      },
+      {
+        "title": "Longitudinal simulations for evaluating AI health agents",
+        "one_line": "This post explores an evaluation framework for personal AI health agents that runs unmodified production code across simulated weeks and months using virtual cl",
+        "url": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
+        "source": "Google Developers",
+        "importance": 2
+      },
+      {
+        "title": "datasette-llm 0.3a0",
+        "one_line": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or bloc",
+        "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+        "source": "Simon Willison",
+        "importance": 2
+      },
+      {
+        "title": "LLM UI Smells & How to Avoid Them",
+        "one_line": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The m",
+        "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+        "source": "Simon Willison",
+        "importance": 2
+      },
+      {
+        "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+        "one_line": "346 points, 104 comments on Hacker News",
+        "url": "https://cohere.com/blog/transcribe-2",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+        "one_line": "309 points, 279 comments on Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50796504",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+        "one_line": "116 points, 74 comments on Hacker News",
+        "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "AI circular financing, mapped: is there an AI bubble?",
+        "one_line": "55 points, 74 comments on Hacker News",
+        "url": "https://ai-circular-economy.com/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Instinct and DoorDash team up for agent-led deliveries",
+        "one_line": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+        "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      },
+      {
+        "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+        "one_line": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+        "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      },
+      {
+        "title": "Suno wants to redefine what counts as AI-generated music with new label",
+        "one_line": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+        "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      },
+      {
+        "title": "Welcome to the age of AI paranoia",
+        "one_line": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, ",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+        "source": "The Verge AI",
+        "importance": 2
+      },
+      {
+        "title": "Sans AI font turns scraped web text into gibberish for AI bots",
+        "one_line": "Australia's RMIT University developed Sans AI, a font that makes text unreadable to AI bots while people can still read it normally. A Chrome extension randomly",
+        "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
+        "one_line": "US employers attributed nearly 21,000 planned job cuts to AI in November 2026, up from 1,265 in October, according to Challenger, Gray & Christmas. That sounds ",
+        "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
+        "one_line": "With Transcribe 2 and Transcribe 2 Nano, Cohere has released two new open-weight models for automatic speech recognition (ASR). The article Cohere's Transcribe ",
+        "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
+        "one_line": "Emaar founder Mohamed Ali Alabbar has AI agents conduct job interviews and check hotel renovations for unnecessary costs, and he recommends AI-driven employee r",
+        "url": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident",
+        "one_line": "G42 CEO Peng Xiao says there's no reliable way to contain a new generation of autonomous AI systems and warns that a serious incident in cybersecurity or biotec",
+        "url": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
+        "one_line": "The NSA is considering restrictions on AI-assisted cryptography research after Anthropic, OpenAI, and Google reported unexpectedly rapid progress on mathematica",
+        "url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "A web app for running live transcription through Cohere Transcribe 2",
+        "one_line": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2",
+        "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+        "source": "Simon Willison",
+        "importance": 1
+      },
+      {
+        "title": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out",
+        "one_line": "DigitalBridge CEO Marc Ganzi puts the global AI infrastructure market at $42 trillion and warns that the U.S. will be short about 20 gigawatts of electricity as",
+        "url": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/",
+        "source": "The Decoder",
+        "importance": 1
+      },
+      {
+        "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+        "one_line": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behin",
+        "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+        "source": "AWS Machine Learning",
+        "importance": 1
+      },
+      {
+        "title": "How Commonwealth Bank of Australia built agentic data lineage",
+        "one_line": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and",
+        "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
+        "source": "AWS Machine Learning",
+        "importance": 1
+      },
+      {
+        "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
+        "one_line": "The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built agents, schedules, and wor",
+        "url": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
+        "source": "AWS Machine Learning",
+        "importance": 1
+      },
+      {
+        "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
+        "one_line": "Most organizations keep their numbers in vetted dashboards and governed datasets, yet users still have to know which one holds the answer. This post shows an ar",
+        "url": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/",
+        "source": "AWS Machine Learning",
+        "importance": 1
+      },
+      {
+        "title": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock",
+        "one_line": "CNX Resources built governed enterprise AI on Amazon Bedrock with AWS Partner Pariveda. Its first workload, an assistant called Dwight, answers plain-language q",
+        "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/",
+        "source": "AWS Machine Learning",
+        "importance": 1
+      },
+      {
+        "title": "How to use prompt caching for LLMs on Amazon SageMaker AI",
+        "one_line": "Prompt caching is a property of the inference engine, not only a managed-API feature. This post shows how to turn on SGLang prefix caching for open-weight LLMs ",
+        "url": "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/",
+        "source": "AWS Machine Learning",
+        "importance": 1
+      },
+      {
+        "title": "Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore",
+        "one_line": "Nasuni built AI Activate to give AI agents governed, permission-aware access to petabytes of enterprise file data. It uses Amazon Bedrock AgentCore to host Mode",
+        "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/",
+        "source": "AWS Machine Learning",
+        "importance": 1
+      }
+    ],
+    "Benchmarks & leaderboards": [],
+    "Research worth explaining": [
+      {
+        "title": "Trending on Hugging Face: CohereLabs/cohere-transcribe-2.0",
+        "one_line": "307 likes, pipeline: automatic-speech-recognition",
+        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+        "source": "Hugging Face trending",
+        "importance": 2
+      },
+      {
+        "title": "Trending on Hugging Face: LumineResearch/Lumine2",
+        "one_line": "613 likes, pipeline: image-text-to-text",
+        "url": "https://huggingface.co/LumineResearch/Lumine2",
+        "source": "Hugging Face trending",
+        "importance": 2
+      },
+      {
+        "title": "Post-quantum SSH on the Hub",
+        "one_line": "",
+        "url": "https://huggingface.co/blog/ssh-post-quantum",
+        "source": "Hugging Face blog",
+        "importance": 1
+      }
+    ],
+    "Business & industry": [
+      {
+        "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+        "one_line": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+        "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+        "source": "TechCrunch AI",
+        "importance": 1
+      },
+      {
+        "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+        "one_line": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+        "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+        "source": "TechCrunch AI",
+        "importance": 1
+      }
+    ]
+  }
+}
