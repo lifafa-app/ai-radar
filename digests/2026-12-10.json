@@ -1,0 +1,344 @@
+{
+  "summary": "75 new items collected. Ranked by keywords because Gemini was not available.",
+  "two_reel_day": false,
+  "two_reel_reason": "",
+  "picks": [
+    {
+      "title": "Anthropic announces Explore, a Claude artifacts app store",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "143 points, 89 comments on Hacker News"
+      ],
+      "sources": [
+        "https://claude.com/resources/articles/explore-artifacts"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "Google has launched its own breed of cute little AI helpers."
+      ],
+      "sources": [
+        "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
+      ],
+      "verify": []
+    },
+    {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
+      ],
+      "sources": [
+        "https://openai.com/index/violence-interventions-in-chatgpt"
+      ],
+      "verify": []
+    }
+  ],
+  "sections": {
+    "Model launches & updates": [],
+    "Apps & tools": [
+      {
+        "title": "Anthropic announces Explore, a Claude artifacts app store",
+        "one_line": "143 points, 89 comments on Hacker News",
+        "url": "https://claude.com/resources/articles/explore-artifacts",
+        "source": "Hacker News",
+        "importance": 5
+      },
+      {
+        "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+        "one_line": "Google has launched its own breed of cute little AI helpers.",
+        "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+        "source": "TechCrunch AI",
+        "importance": 5
+      },
+      {
+        "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+        "one_line": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+        "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+        "source": "OpenAI",
+        "importance": 5
+      },
+      {
+        "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+        "one_line": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+        "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+        "source": "OpenAI",
+        "importance": 5
+      },
+      {
+        "title": "Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offeri",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/s1-sec",
+        "source": "Anthropic",
+        "importance": 5
+      },
+      {
+        "title": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency",
+        "one_line": "Google DeepMind released Gemini 4 Live, a real-time voice model with 0.39s time to first audio, and Gemini 4 Live Translate for 70+ languages. Both run on the G",
+        "url": "https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/",
+        "source": "MarkTechPost",
+        "importance": 5
+      },
+      {
+        "title": "Quoting Claude Model 4",
+        "one_line": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only wo",
+        "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+        "source": "Simon Willison",
+        "importance": 4
+      },
+      {
+        "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+        "one_line": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette th",
+        "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+        "source": "Simon Willison",
+        "importance": 4
+      },
+      {
+        "title": "datasette-llama-server-mac 1.1.1a0",
+        "one_line": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this s",
+        "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+        "source": "Simon Willison",
+        "importance": 4
+      },
+      {
+        "title": "datasette-llama-server 0.1a0",
+        "one_line": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI",
+        "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+        "source": "Simon Willison",
+        "importance": 4
+      },
+      {
+        "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+        "one_line": "424 points, 142 comments on Hacker News",
+        "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic tries to block Claude from being used to crack security systems",
+        "one_line": "227 points, 199 comments on Hacker News",
+        "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting",
+        "one_line": "94 points, 36 comments on Hacker News",
+        "url": "https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+        "one_line": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+        "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+        "one_line": "Anthropic is also releasing a curated page of public artifacts.",
+        "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+        "one_line": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a",
+        "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+        "one_line": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+        "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+        "one_line": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat ",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+        "source": "The Verge AI",
+        "importance": 4
+      },
+      {
+        "title": "Google is rolling out its Gemini AI agent for work",
+        "one_line": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected serv",
+        "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+        "source": "The Verge AI",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
+        "one_line": "A new Anthropic study finds that problematic AI behavior emerges as early as pretraining. For example, the company's internal Model 4 tried to keep training fro",
+        "url": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI's ChatGPT text watermark is too unreliable for everyday use",
+        "one_line": "OpenAI’s textGrain detects its watermark in about 90 percent of unedited, watermarked GPT-5.4 samples. Randomly deleting 20 percent of the words drops detection",
+        "url": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
+        "one_line": "OpenAI trained an internal AI model to optimize engineering designs autonomously in simulations of fluid mechanics, structural mechanics, and robotics. With mor",
+        "url": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
+        "one_line": "Google is rolling out its Gemini agent to businesses worldwide, allowing it to use Anthropic's Claude and OpenAI models alongside its own. New \"Minis\" are desig",
+        "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Gemini 4 Carbon nears human practice gains on Earthborne Rangers",
+        "one_line": "According to Epoch AI, AI models are improving substantially through practice for the first time: Gemini 4 Carbon completes 7.2 additional objectives after eigh",
+        "url": "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "How much water and electricity does AI use?",
+        "one_line": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+        "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+        "source": "OpenAI",
+        "importance": 4
+      },
+      {
+        "title": "Try your Google AI Ultra plan in eligible coding agents",
+        "one_line": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+        "source": "Google AI",
+        "importance": 4
+      },
+      {
+        "title": "We’re co-designing an AI research assistant for policymakers.",
+        "one_line": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+        "source": "Google AI",
+        "importance": 4
+      },
+      {
+        "title": "These organizations are applying AI to climate and nature solutions",
+        "one_line": "From cutting fertilizer use to tracking mangroves, 16 Asia-Pacific teams share climate and nature tools at Google DeepMind Demo Day.",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
+        "source": "Google DeepMind",
+        "importance": 4
+      },
+      {
+        "title": "Former product chief at X launches trust infrastructure startup called Foil",
+        "one_line": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life",
+        "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+        "source": "TechCrunch AI",
+        "importance": 3
+      },
+      {
+        "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+        "one_line": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Ca",
+        "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+        "source": "TechCrunch AI",
+        "importance": 3
+      },
+      {
+        "title": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks",
+        "one_line": "Meta has released Muse Ember 1.1, the smallest model in its Muse family. It scores 41 on the Artificial Analysis Intelligence Index, costs $0.07 per million inp",
+        "url": "https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/",
+        "source": "MarkTechPost",
+        "importance": 3
+      },
+      {
+        "title": "Dotmail by OpenAI",
+        "one_line": "Give your ChatGPT agent its own email address Discussion | Link",
+        "url": "https://www.producthunt.com/products/openai",
+        "source": "Product Hunt",
+        "importance": 3
+      },
+      {
+        "title": "Gemini Minis",
+        "one_line": "An agent model built for privacy and teamwork Discussion | Link",
+        "url": "https://www.producthunt.com/products/g-suite-2",
+        "source": "Product Hunt",
+        "importance": 3
+      },
+      {
+        "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
+        "one_line": "Google DeepMind and Cancer Research UK launch a data science fellowship to build agentic AI tools for cancer research. Get the details.",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/",
+        "source": "Google DeepMind",
+        "importance": 3
+      },
+      {
+        "title": "Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM",
+        "one_line": "Agent Development Kit (ADK) for Kotlin 2.0 brings graph-based workflow orchestration to the JVM with an idiomatic Kotlin DSL, typed function nodes, ClassifierNo",
+        "url": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
+        "source": "Google Developers",
+        "importance": 3
+      },
+      {
+        "title": "Why are we taking AI executives seriously?",
+        "one_line": "803 points, 746 comments on Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50822944",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+        "one_line": "348 points, 247 comments on Hacker News",
+        "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+        "source": "Hacker News",
+        "importance": 2
+      }
+    ],
+    "Benchmarks & leaderboards": [],
+    "Research worth explaining": [
+      {
+        "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+        "one_line": "",
+        "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+        "source": "Hugging Face blog",
+        "importance": 2
+      },
+      {
+        "title": "Trending on Hugging Face: ideogram-ai/Ideogram-4.6-dev",
+        "one_line": "464 likes, pipeline: image-to-image",
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+        "source": "Hugging Face trending",
+        "importance": 2
+      },
+      {
+        "title": "Trending on Hugging Face: Nanbeige/Nanbeige4.3-3B",
+        "one_line": "540 likes, pipeline: text-generation",
+        "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+        "source": "Hugging Face trending",
+        "importance": 2
+      }
+    ],
+    "Business & industry": []
+  }
+}
