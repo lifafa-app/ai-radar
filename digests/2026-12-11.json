@@ -1,0 +1,343 @@
+{
+  "summary": "78 new items collected. Ranked by keywords because Gemini was not available.",
+  "two_reel_day": false,
+  "two_reel_reason": "",
+  "picks": [
+    {
+      "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "Google has released Gemini Transcribe 1 and Gemini Transcribe Live 1, two speech recognition models that are faster, more accurate, and up to 36 percent cheaper than their predecessors. The live model"
+      ],
+      "sources": [
+        "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "Anthropic is dropping the waitlist for Claude Duet, its proactive AI work agent, and launching it in more than 150 countries. The app runs on Claude Opus 5.5, includes its own cloud browser, and conne"
+      ],
+      "sources": [
+        "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Today Anthropic, PBC priced its initial public offering of its Class A common stock.",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [],
+      "sources": [
+        "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
+      ],
+      "verify": []
+    }
+  ],
+  "sections": {
+    "Model launches & updates": [],
+    "Apps & tools": [
+      {
+        "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+        "one_line": "Google has released Gemini Transcribe 1 and Gemini Transcribe Live 1, two speech recognition models that are faster, more accurate, and up to 36 percent cheaper",
+        "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+        "source": "The Decoder",
+        "importance": 5
+      },
+      {
+        "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+        "one_line": "Anthropic is dropping the waitlist for Claude Duet, its proactive AI work agent, and launching it in more than 150 countries. The app runs on Claude Opus 5.5, i",
+        "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+        "source": "The Decoder",
+        "importance": 5
+      },
+      {
+        "title": "Today Anthropic, PBC priced its initial public offering of its Class A common stock.",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+        "source": "Anthropic",
+        "importance": 5
+      },
+      {
+        "title": "We are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude ",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+        "source": "Anthropic",
+        "importance": 5
+      },
+      {
+        "title": "Qwen-SVG",
+        "one_line": "730 points, 104 comments on Hacker News",
+        "url": "https://github.com/QwenLM/Qwen-SVG",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Is your son an open source AI hacker?",
+        "one_line": "540 points, 111 comments on Hacker News",
+        "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Gemini Transcribe 1",
+        "one_line": "531 points, 280 comments on Hacker News",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+        "one_line": "255 points, 167 comments on Hacker News",
+        "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+        "one_line": "204 points, 188 comments on Hacker News",
+        "url": "https://twitter.com/superalesha/status/2130956967006908910",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Claude likes to silently change your contracts",
+        "one_line": "93 points, 20 comments on Hacker News",
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "What 490k people told Anthropic they want from AI",
+        "one_line": "92 points, 142 comments on Hacker News",
+        "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+        "one_line": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+        "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "Gemini in Chrome can now automatically apply saved AI skills",
+        "one_line": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+        "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+        "one_line": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+        "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+        "one_line": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today ",
+        "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+        "source": "The Verge AI",
+        "importance": 4
+      },
+      {
+        "title": "Google’s new Gemini transcription models are built right into the app",
+        "one_line": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Trans",
+        "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+        "source": "The Verge AI",
+        "importance": 4
+      },
+      {
+        "title": "Meet the man who designed Anthropic’s wild corporate structure",
+        "one_line": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term ",
+        "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+        "source": "The Verge AI",
+        "importance": 4
+      },
+      {
+        "title": "Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data",
+        "one_line": "A researcher used Anthropic's Claude Fable 5.2 to find a dwarf planet candidate in public astronomy archives in under five hours. The object is an estimated 700",
+        "url": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Reconstructing molecular structures with AI",
+        "one_line": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+        "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+        "source": "OpenAI",
+        "importance": 4
+      },
+      {
+        "title": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/risk-report-updates",
+        "source": "Anthropic",
+        "importance": 4
+      },
+      {
+        "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
+        "one_line": "Black Forest Labs has released Flung 8B, its first language model. Instead of writing one word at a time, it shapes text from noise the way an image generator d",
+        "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
+        "source": "The Decoder",
+        "importance": 3
+      },
+      {
+        "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
+        "one_line": "Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context. Teams can discover, govern, and reuse models, feature groups, evaluators, and dat",
+        "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/",
+        "source": "AWS Machine Learning",
+        "importance": 3
+      },
+      {
+        "title": "Brandfetch for ChatGPT",
+        "one_line": "Real logos, colors, and fonts of 50M+ brands, in ChatGPT Discussion | Link",
+        "url": "https://www.producthunt.com/products/brandfetch",
+        "source": "Product Hunt",
+        "importance": 3
+      },
+      {
+        "title": "Qwen-SVG",
+        "one_line": "Unified Vision, Language & Audio Generation Through Code Discussion | Link",
+        "url": "https://www.producthunt.com/products/qwen4-max-preview",
+        "source": "Product Hunt",
+        "importance": 3
+      },
+      {
+        "title": "Claude Duet",
+        "one_line": "Your AI coworker that spots what needs attention Discussion | Link",
+        "url": "https://www.producthunt.com/products/claude-cowork-plugins",
+        "source": "Product Hunt",
+        "importance": 3
+      },
+      {
+        "title": "Investing in San Francisco",
+        "one_line": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+        "url": "https://openai.com/index/investing-in-san-francisco-housing",
+        "source": "OpenAI",
+        "importance": 3
+      },
+      {
+        "title": "Honoring human rights defenders",
+        "one_line": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+        "url": "https://openai.com/index/honoring-human-rights-defenders",
+        "source": "OpenAI",
+        "importance": 3
+      },
+      {
+        "title": "Additional privacy information for Australian users",
+        "one_line": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+        "url": "https://openai.com/policies/au-privacy-information",
+        "source": "OpenAI",
+        "importance": 3
+      },
+      {
+        "title": "New updates to SynthID Detector",
+        "one_line": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+        "source": "Google AI",
+        "importance": 3
+      },
+      {
+        "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
+        "one_line": "An AI agent that runs on your laptop usually needs a second setup on a Kubernetes cluster, because the sandbox, files, network rules, keys, and machine sizes ch",
+        "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
+        "source": "Google Developers",
+        "importance": 2
+      },
+      {
+        "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+        "one_line": "661 points, 339 comments on Hacker News",
+        "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Grafana introduces open-weight models for Observability",
+        "one_line": "304 points, 26 comments on Hacker News",
+        "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "How to Make Real Pixel Art Games with AI",
+        "one_line": "165 points, 80 comments on Hacker News",
+        "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Artex: AI autonomous penetration testing system",
+        "one_line": "151 points, 53 comments on Hacker News",
+        "url": "https://github.com/BaaRai/ARTEX",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+        "one_line": "140 points, 138 comments on Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50840177",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
+        "one_line": "123 points, 87 comments on Hacker News",
+        "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement",
+        "one_line": "89 points, 151 comments on Hacker News",
+        "url": "https://whyileftgoogle.ai/",
+        "source": "Hacker News",
+        "importance": 2
+      }
+    ],
+    "Benchmarks & leaderboards": [],
+    "Research worth explaining": [
+      {
+        "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+        "one_line": "",
+        "url": "https://huggingface.co/blog/hf-s3ream",
+        "source": "Hugging Face blog",
+        "importance": 2
+      },
+      {
+        "title": "Trending on Hugging Face: ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "one_line": "494 likes, pipeline: image-to-image",
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "source": "Hugging Face trending",
+        "importance": 2
+      }
+    ],
+    "Business & industry": [
+      {
+        "title": "DeepSeek weighs $250B IPO valuation, filing by early February, sources say",
+        "one_line": "348 points, 10 comments on Hacker News",
+        "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+        "source": "Hacker News",
+        "importance": 4
+      }
+    ]
+  }
+}
