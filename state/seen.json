@@ -3,8 +3,8 @@
   "date": "2026-11-22",
   "source": "Hacker News"
  },
- "https://a90.com/experiments/same-advice": {
-  "date": "2026-11-21",
+ "https://100toolkit.com/blog/uvb-76": {
+  "date": "2026-12-13",
   "source": "Hacker News"
  },
  "https://ai-circular-economy.com": {
@@ -21,14 +21,6 @@
  },
  "https://anil.recoil.org/notes/ai-prepping": {
   "date": "2026-12-02",
-  "source": "Hacker News"
- },
- "https://ankitg.me/blog/vibecoding-inference-chip": {
-  "date": "2026-11-21",
-  "source": "Hacker News"
- },
- "https://architectlabs.com/blog/frostbite": {
-  "date": "2026-11-21",
   "source": "Hacker News"
  },
  "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence": {
@@ -67,10 +59,6 @@
   "date": "2026-12-11",
   "source": "AWS Machine Learning"
  },
- "https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents": {
-  "date": "2026-11-21",
-  "source": "AWS Machine Learning"
- },
  "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies": {
   "date": "2026-12-08",
   "source": "AWS Machine Learning"
@@ -89,10 +77,6 @@
  },
  "https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore": {
   "date": "2026-12-08",
-  "source": "AWS Machine Learning"
- },
- "https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill": {
-  "date": "2026-11-21",
   "source": "AWS Machine Learning"
  },
  "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime": {
@@ -143,20 +127,12 @@
   "date": "2026-12-11",
   "source": "AWS Machine Learning"
  },
- "https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai": {
-  "date": "2026-11-21",
-  "source": "AWS Machine Learning"
- },
  "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore": {
   "date": "2026-12-08",
   "source": "AWS Machine Learning"
  },
  "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai": {
   "date": "2026-12-08",
-  "source": "AWS Machine Learning"
- },
- "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-sagemaker-hyperpod-global-inference-gateway-one-endpoint-across-regions-and-clusters": {
-  "date": "2026-11-21",
   "source": "AWS Machine Learning"
  },
  "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview": {
@@ -181,10 +157,6 @@
  },
  "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai": {
   "date": "2026-12-01",
-  "source": "AWS Machine Learning"
- },
- "https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together": {
-  "date": "2026-11-21",
   "source": "AWS Machine Learning"
  },
  "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200": {
@@ -375,6 +347,10 @@
   "date": "2026-12-01",
   "source": "Hacker News"
  },
+ "https://claude.com/pricing": {
+  "date": "2026-12-13",
+  "source": "Hacker News"
+ },
  "https://claude.com/resources/articles/explore-artifacts": {
   "date": "2026-12-10",
   "source": "Hacker News"
@@ -404,7 +380,7 @@
   "source": "Hacker News"
  },
  "https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds": {
-  "date": "2026-11-21",
+  "date": "2026-12-13",
   "source": "Google Developers"
  },
  "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm": {
@@ -432,7 +408,7 @@
   "source": "Google Developers"
  },
  "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies": {
-  "date": "2026-11-21",
+  "date": "2026-12-13",
   "source": "Google Developers"
  },
  "https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies": {
@@ -448,11 +424,11 @@
   "source": "Google Developers"
  },
  "https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui": {
-  "date": "2026-11-21",
+  "date": "2026-12-13",
   "source": "Google Developers"
  },
  "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise": {
-  "date": "2026-11-21",
+  "date": "2026-12-13",
   "source": "Google Developers"
  },
  "https://developers.googleblog.com/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus": {
@@ -579,6 +555,10 @@
   "date": "2026-12-05",
   "source": "Hacker News"
  },
+ "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf": {
+  "date": "2026-12-13",
+  "source": "Hacker News"
+ },
  "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026": {
   "date": "2026-12-05",
   "source": "Hacker News"
@@ -667,20 +647,12 @@
   "date": "2026-12-09",
   "source": "Hugging Face trending"
  },
- "https://huggingface.co/Sentinel7/h3": {
-  "date": "2026-11-21",
-  "source": "Hugging Face trending"
- },
  "https://huggingface.co/SulphurAI/Sulphur-3": {
   "date": "2026-11-23",
   "source": "Hugging Face trending"
  },
  "https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next": {
   "date": "2026-12-05",
-  "source": "Hugging Face trending"
- },
- "https://huggingface.co/apple/DepthPro2": {
-  "date": "2026-11-21",
   "source": "Hugging Face trending"
  },
  "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview": {
@@ -739,10 +711,6 @@
   "date": "2026-11-27",
   "source": "Hugging Face blog"
  },
- "https://huggingface.co/blog/harness-adapters-at-scale": {
-  "date": "2026-11-21",
-  "source": "Hugging Face blog"
- },
  "https://huggingface.co/blog/hf-s3ream": {
   "date": "2026-12-11",
   "source": "Hugging Face blog"
@@ -769,10 +737,6 @@
  },
  "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb": {
   "date": "2026-11-26",
-  "source": "Hugging Face blog"
- },
- "https://huggingface.co/blog/inkling2mini": {
-  "date": "2026-11-21",
   "source": "Hugging Face blog"
  },
  "https://huggingface.co/blog/nvidia/autofa": {
@@ -907,12 +871,8 @@
   "date": "2026-12-07",
   "source": "Hugging Face trending"
  },
- "https://huggingface.co/thinkingmachines/Inkling-2-Mini": {
-  "date": "2026-11-21",
-  "source": "Hugging Face trending"
- },
- "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF": {
-  "date": "2026-11-21",
+ "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B": {
+  "date": "2026-12-13",
   "source": "Hugging Face trending"
  },
  "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": {
@@ -1196,7 +1156,7 @@
   "source": "Mistral"
  },
  "https://mistral.ai/news/mistral-large-4-oss": {
-  "date": "2026-11-21",
+  "date": "2026-12-13",
   "source": "Mistral"
  },
  "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier": {
@@ -1419,10 +1379,6 @@
   "date": "2026-11-25",
   "source": "OpenAI"
  },
- "https://openai.com/business/customer-stories/hebbia": {
-  "date": "2026-11-21",
-  "source": "OpenAI"
- },
  "https://openai.com/business/customer-stories/ifood": {
   "date": "2026-11-25",
   "source": "OpenAI"
@@ -1467,10 +1423,6 @@
   "date": "2026-12-02",
   "source": "OpenAI"
  },
- "https://openai.com/index/combatting-adversarial-distillation": {
-  "date": "2026-11-21",
-  "source": "OpenAI"
- },
  "https://openai.com/index/expanding-ai-access-california-government": {
   "date": "2026-12-05",
   "source": "OpenAI"
@@ -1493,10 +1445,6 @@
  },
  "https://openai.com/index/introducing-gpt-6-3-astra": {
   "date": "2026-12-12",
-  "source": "OpenAI"
- },
- "https://openai.com/index/introducing-medchembench": {
-  "date": "2026-11-21",
   "source": "OpenAI"
  },
  "https://openai.com/index/introducing-shirudo": {
@@ -1587,10 +1535,6 @@
   "date": "2026-12-04",
   "source": "Hacker News"
  },
- "https://signal.org/blog/protecting-your-privacy": {
-  "date": "2026-11-21",
-  "source": "Hacker News"
- },
  "https://simonwillison.net/2026/Dec/1/at-protocol-spaces": {
   "date": "2026-12-02",
   "source": "Simon Willison"
@@ -1641,6 +1585,14 @@
  },
  "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson": {
   "date": "2026-12-11",
+  "source": "Simon Willison"
+ },
+ "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto": {
+  "date": "2026-12-13",
+  "source": "Simon Willison"
+ },
+ "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky": {
+  "date": "2026-12-13",
   "source": "Simon Willison"
  },
  "https://simonwillison.net/2026/Dec/2/datasette": {
@@ -1747,14 +1699,6 @@
   "date": "2026-12-10",
   "source": "Simon Willison"
  },
- "https://simonwillison.net/2026/Nov/20/levent-alpoge": {
-  "date": "2026-11-21",
-  "source": "Simon Willison"
- },
- "https://simonwillison.net/2026/Nov/20/ravi-vakil": {
-  "date": "2026-11-21",
-  "source": "Simon Willison"
- },
  "https://simonwillison.net/2026/Nov/21/muru": {
   "date": "2026-11-22",
   "source": "Simon Willison"
@@ -1835,29 +1779,9 @@
   "date": "2026-12-05",
   "source": "Hacker News"
  },
- "https://spectrum.ieee.org/epic-games-unreal-engine-ai": {
-  "date": "2026-11-21",
-  "source": "Hacker News"
- },
  "https://studybolt.ai": {
   "date": "2026-12-07",
   "source": "Hacker News"
- },
- "https://techcrunch.com/2026/11/20/6-ai-powered-gadgets-that-could-make-your-home-office-smarter": {
-  "date": "2026-11-21",
-  "source": "TechCrunch AI"
- },
- "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too": {
-  "date": "2026-11-21",
-  "source": "TechCrunch AI"
- },
- "https://techcrunch.com/2026/11/20/chips-can-survive-the-space-environment-can-their-financing": {
-  "date": "2026-11-21",
-  "source": "TechCrunch AI"
- },
- "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building": {
-  "date": "2026-11-21",
-  "source": "TechCrunch AI"
  },
  "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias": {
   "date": "2026-11-22",
@@ -2515,12 +2439,20 @@
   "date": "2026-12-12",
   "source": "TechCrunch AI"
  },
- "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it": {
-  "date": "2026-11-26",
+ "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers": {
+  "date": "2026-12-13",
   "source": "TechCrunch AI"
  },
- "https://techcrunch.com/podcast/the-fallout-from-nvidias-jensen-huang-scandal-continues": {
-  "date": "2026-11-21",
+ "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor": {
+  "date": "2026-12-13",
+  "source": "TechCrunch AI"
+ },
+ "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown": {
+  "date": "2026-12-13",
+  "source": "TechCrunch AI"
+ },
+ "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it": {
+  "date": "2026-11-26",
   "source": "TechCrunch AI"
  },
  "https://techstackups.com/articles/google-workspace-ai-agents-mcp": {
@@ -2687,10 +2619,6 @@
   "date": "2026-12-10",
   "source": "The Decoder"
  },
- "https://the-decoder.com/apple-joins-the-race-for-ai-agents-that-control-your-device-while-raising-new-barriers-for-competitors": {
-  "date": "2026-11-21",
-  "source": "The Decoder"
- },
  "https://the-decoder.com/back-to-back-cyber-incidents-at-us-financial-investigators-and-spy-agencies-follow-a-string-of-federal-hacks-and-outages": {
   "date": "2026-11-26",
   "source": "The Decoder"
@@ -2711,8 +2639,8 @@
   "date": "2026-12-11",
   "source": "The Decoder"
  },
- "https://the-decoder.com/bloomberg-analysis-of-10-million-job-postings-shows-ai-exposed-roles-in-china-fell-10-percentage-points-faster-than-others": {
-  "date": "2026-11-21",
+ "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models": {
+  "date": "2026-12-13",
   "source": "The Decoder"
  },
  "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check": {
@@ -2831,14 +2759,6 @@
   "date": "2026-12-09",
   "source": "The Decoder"
  },
- "https://the-decoder.com/googles-gemini-can-now-run-mac-apps-and-finish-desktop-chores-in-the-background-while-you-keep-working": {
-  "date": "2026-11-21",
-  "source": "The Decoder"
- },
- "https://the-decoder.com/googles-latest-homepage-update-pushes-its-search-engine-further-toward-an-ai-answer-engine": {
-  "date": "2026-11-21",
-  "source": "The Decoder"
- },
  "https://the-decoder.com/gpt-6-2-astra-and-sol-get-to-the-point-faster-but-score-lower-on-transparency-than-claude": {
   "date": "2026-11-23",
   "source": "The Decoder"
@@ -2853,10 +2773,6 @@
  },
  "https://the-decoder.com/hackers-breached-the-us-air-forces-flagship-cloud-one-platform-report-says": {
   "date": "2026-11-28",
-  "source": "The Decoder"
- },
- "https://the-decoder.com/hermes-agents-collective-wisdom-feature-turns-one-employees-ai-trick-into-the-whole-teams-skill": {
-  "date": "2026-11-21",
   "source": "The Decoder"
  },
  "https://the-decoder.com/hours-after-anthropic-claims-a-claude-proof-of-the-riemann-hypothesis-stanford-releases-an-all-human-competing-draft": {
@@ -2923,6 +2839,10 @@
   "date": "2026-11-26",
   "source": "The Decoder"
  },
+ "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models": {
+  "date": "2026-12-13",
+  "source": "The Decoder"
+ },
  "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver": {
   "date": "2026-12-08",
   "source": "The Decoder"
@@ -2945,10 +2865,6 @@
  },
  "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems": {
   "date": "2026-12-04",
-  "source": "The Decoder"
- },
- "https://the-decoder.com/nvidia-bets-at-least-500-million-on-inceptions-diffusion-models-to-strengthen-its-open-source-nemotron-lineup": {
-  "date": "2026-11-21",
   "source": "The Decoder"
  },
  "https://the-decoder.com/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-after-tighter-us-export-controls": {
@@ -2975,6 +2891,10 @@
   "date": "2026-12-06",
   "source": "The Decoder"
  },
+ "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts": {
+  "date": "2026-12-13",
+  "source": "The Decoder"
+ },
  "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says": {
   "date": "2026-12-04",
   "source": "The Decoder"
@@ -2983,16 +2903,16 @@
   "date": "2026-12-02",
   "source": "The Decoder"
  },
+ "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds": {
+  "date": "2026-12-13",
+  "source": "The Decoder"
+ },
  "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork": {
   "date": "2026-11-28",
   "source": "The Decoder"
  },
  "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode": {
   "date": "2026-12-12",
-  "source": "The Decoder"
- },
- "https://the-decoder.com/openai-makes-it-much-harder-for-attackers-to-extract-how-its-latest-ai-models-think": {
-  "date": "2026-11-21",
   "source": "The Decoder"
  },
  "https://the-decoder.com/openai-o1-co-creator-noam-brown-urges-promising-students-to-drop-out-as-ai-enters-a-very-steep-rate-of-progress": {
@@ -3091,10 +3011,6 @@
   "date": "2026-11-23",
   "source": "The Decoder"
  },
- "https://the-decoder.com/signal-blocks-screenshots-on-ios-27-and-android-to-stop-ai-agents-from-reading-private-chats": {
-  "date": "2026-11-21",
-  "source": "The Decoder"
- },
  "https://the-decoder.com/silicon-valleys-growing-obsession-with-ai-doomsday-is-turning-parts-of-the-tech-industry-toward-cult-like-devotion": {
   "date": "2026-11-22",
   "source": "The Decoder"
@@ -3121,6 +3037,10 @@
  },
  "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time": {
   "date": "2026-12-10",
+  "source": "The Decoder"
+ },
+ "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money": {
+  "date": "2026-12-13",
   "source": "The Decoder"
  },
  "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models": {
@@ -3344,7 +3264,7 @@
   "source": "Anthropic"
  },
  "https://www.anthropic.com/news/ipo-close": {
-  "date": "2026-11-21",
+  "date": "2026-12-13",
   "source": "Anthropic"
  },
  "https://www.anthropic.com/news/joint-statement-cryptography": {
@@ -3501,14 +3421,6 @@
  },
  "https://www.marktechpost.com/2026/11/20/baseten-bison-1-groundhog-1-gemma-4-decision-models": {
   "date": "2026-11-22",
-  "source": "MarkTechPost"
- },
- "https://www.marktechpost.com/2026/11/20/nvidia-nemotron-labs-sigma-continuous-diffusion-language-model": {
-  "date": "2026-11-21",
-  "source": "MarkTechPost"
- },
- "https://www.marktechpost.com/2026/11/20/radixark-daisyrose-27b-agentic-model": {
-  "date": "2026-11-21",
   "source": "MarkTechPost"
  },
  "https://www.marktechpost.com/2026/11/21/columbia-certik-tensorlean-formal-verification-gpu-kernels": {
@@ -3703,9 +3615,13 @@
   "date": "2026-12-12",
   "source": "MarkTechPost"
  },
- "https://www.motherjones.com/politics/2026/11/google-alphabet-union-school-ai-protest-gemini-workers-petition": {
-  "date": "2026-11-21",
-  "source": "Hacker News"
+ "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai": {
+  "date": "2026-12-13",
+  "source": "MarkTechPost"
+ },
+ "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release": {
+  "date": "2026-12-13",
+  "source": "MarkTechPost"
  },
  "https://www.msn.com/en-us/money/top-stocks/anthropic-stock-sinks-below-ipo-price-why-that-s-happened-so-fast/ar-AA2i7rqa": {
   "date": "2026-11-25",
@@ -3713,10 +3629,6 @@
  },
  "https://www.nature.com/articles/d41586-026-04017-8": {
   "date": "2026-12-10",
-  "source": "Hacker News"
- },
- "https://www.nbcnews.com/business/markets/anthropic-shares-markets-selloff-nasdaq-rcna610394": {
-  "date": "2026-11-21",
   "source": "Hacker News"
  },
  "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice": {
@@ -3835,10 +3747,6 @@
   "date": "2026-11-28",
   "source": "Product Hunt"
  },
- "https://www.producthunt.com/products/docker": {
-  "date": "2026-11-21",
-  "source": "Product Hunt"
- },
  "https://www.producthunt.com/products/dots-by-openai": {
   "date": "2026-12-04",
   "source": "Product Hunt"
@@ -3859,6 +3767,10 @@
   "date": "2026-12-04",
   "source": "Product Hunt"
  },
+ "https://www.producthunt.com/products/free-ai-mastering": {
+  "date": "2026-12-13",
+  "source": "Product Hunt"
+ },
  "https://www.producthunt.com/products/friday-work": {
   "date": "2026-12-02",
   "source": "Product Hunt"
@@ -3869,10 +3781,6 @@
  },
  "https://www.producthunt.com/products/g-suite-2": {
   "date": "2026-12-10",
-  "source": "Product Hunt"
- },
- "https://www.producthunt.com/products/greatai-review": {
-  "date": "2026-11-21",
   "source": "Product Hunt"
  },
  "https://www.producthunt.com/products/hippo-3": {
@@ -3909,10 +3817,6 @@
  },
  "https://www.producthunt.com/products/magi-1": {
   "date": "2026-11-26",
-  "source": "Product Hunt"
- },
- "https://www.producthunt.com/products/mailpipe-2": {
-  "date": "2026-11-21",
   "source": "Product Hunt"
  },
  "https://www.producthunt.com/products/minimax": {
@@ -4083,12 +3987,12 @@
   "date": "2026-12-04",
   "source": "Hacker News"
  },
- "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology": {
-  "date": "2026-12-08",
+ "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds": {
+  "date": "2026-12-13",
   "source": "Hacker News"
  },
- "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off": {
-  "date": "2026-11-21",
+ "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology": {
+  "date": "2026-12-08",
   "source": "Hacker News"
  },
  "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off": {
@@ -4114,14 +4018,6 @@
  "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8": {
   "date": "2026-11-28",
   "source": "Hacker News"
- },
- "https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem": {
-  "date": "2026-11-21",
-  "source": "The Verge AI"
- },
- "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app": {
-  "date": "2026-11-21",
-  "source": "The Verge AI"
  },
  "https://www.theverge.com/ai-artificial-intelligence/1039745/dario-amodei-video-games-ai-joblessness": {
   "date": "2026-11-24",
@@ -4267,6 +4163,10 @@
   "date": "2026-12-12",
   "source": "The Verge AI"
  },
+ "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games": {
+  "date": "2026-12-13",
+  "source": "The Verge AI"
+ },
  "https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera": {
   "date": "2026-11-23",
   "source": "The Verge AI"
@@ -4307,10 +4207,6 @@
   "date": "2026-12-11",
   "source": "The Verge AI"
  },
- "https://www.theverge.com/podcast/1038419/outage-outlook-ground-stop-tech-failure-vergecast": {
-  "date": "2026-11-21",
-  "source": "The Verge AI"
- },
  "https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure": {
   "date": "2026-11-22",
   "source": "The Verge AI"
@@ -4325,10 +4221,6 @@
  },
  "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei": {
   "date": "2026-12-11",
-  "source": "The Verge AI"
- },
- "https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax": {
-  "date": "2026-11-21",
   "source": "The Verge AI"
  },
  "https://www.theverge.com/policy/1040096/trump-nvidia-jensen-huang-reinstated": {
@@ -4353,6 +4245,10 @@
  },
  "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test": {
   "date": "2026-12-04",
+  "source": "The Verge AI"
+ },
+ "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures": {
+  "date": "2026-12-13",
   "source": "The Verge AI"
  },
  "https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit": {
@@ -4515,8 +4411,8 @@
   "date": "2026-11-29",
   "source": "Hacker News"
  },
- "https://www.wsj.com/finance/stocks/anthropics-ipo-bust-punctuates-4-trillion-ai-wipeout-on-wall-street-f1f1ec90": {
-  "date": "2026-11-21",
+ "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98": {
+  "date": "2026-12-13",
   "source": "Hacker News"
  },
  "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa": {

@@ -1,0 +1,250 @@
+{
+  "summary": "27 new items collected. Ranked by keywords because Gemini was not available.",
+  "two_reel_day": false,
+  "two_reel_reason": "",
+  "picks": [
+    {
+      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [],
+      "sources": [
+        "https://www.anthropic.com/news/ipo-close"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Research Le Chonk: Built for Coders, Trusted by Defenders. We release the weights of Le Chonk, advancing the frontier of open models in agentic coding and cyber",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [],
+      "sources": [
+        "https://mistral.ai/news/mistral-large-4-oss/"
+      ],
+      "verify": []
+    },
+    {
+      "title": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "OpenAI released GPT-6.3 Astra, its new flagship for coding, design and professional work. It keeps $8/$40 API pricing, adds a 24-hour persistent reasoning mode, and reports 67.3% on Terminal-Bench 4.1"
+      ],
+      "sources": [
+        "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/"
+      ],
+      "verify": []
+    }
+  ],
+  "sections": {
+    "Model launches & updates": [
+      {
+        "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/ipo-close",
+        "source": "Anthropic",
+        "importance": 5
+      },
+      {
+        "title": "Research Le Chonk: Built for Coders, Trusted by Defenders. We release the weights of Le Chonk, advancing the frontier of open models in agentic coding and cyber",
+        "one_line": "",
+        "url": "https://mistral.ai/news/mistral-large-4-oss/",
+        "source": "Mistral",
+        "importance": 5
+      }
+    ],
+    "Apps & tools": [
+      {
+        "title": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
+        "one_line": "OpenAI released GPT-6.3 Astra, its new flagship for coding, design and professional work. It keeps $8/$40 API pricing, adds a 24-hour persistent reasoning mode,",
+        "url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+        "source": "MarkTechPost",
+        "importance": 5
+      },
+      {
+        "title": "How to securely connect internal Cloud Run MCP servers to Gemini Enterprise",
+        "one_line": "How to connect Gemini Enterprise privately to internal StreamableHTTP MCP servers on Cloud Run using Egress Agent Gateway, Private Service Connect, FQDN-scoped ",
+        "url": "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/",
+        "source": "Google Developers",
+        "importance": 4
+      },
+      {
+        "title": "How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI",
+        "one_line": "When building a custom enterprise UI on top of Gemini Enterprise's :streamAssist API, developers must manually implement three core authentication layers. These",
+        "url": "https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/",
+        "source": "Google Developers",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI reportedly sees major revenue slowdown",
+        "one_line": "171 points, 149 comments on Hacker News",
+        "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+        "one_line": "117 points, 74 comments on Hacker News",
+        "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+        "one_line": "67 points, 53 comments on Hacker News",
+        "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Claude Ultra Plan now only 10x Pro",
+        "one_line": "62 points, 65 comments on Hacker News",
+        "url": "https://claude.com/pricing",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "one_line": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the ",
+        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI reportedly sees major revenue slowdown",
+        "one_line": "OpenAI reportedly missed most of its revenue targets in November.",
+        "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI’s new water and power numbers are missing the big picture",
+        "one_line": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technic",
+        "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+        "source": "The Verge AI",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+        "one_line": "OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scene",
+        "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
+        "one_line": "OpenAI, Google, and Anthropic get their training data from a surprisingly small group of shared suppliers, according to a study posted on arXiv. Researchers ana",
+        "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+        "one_line": "The Allen Institute for AI has released Molmo 3, an open vision model that estimates distances, tells which way surfaces face, and detects objects in 3D. Its 4-",
+        "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+        "source": "The Decoder",
+        "importance": 3
+      },
+      {
+        "title": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
+        "one_line": "Cloudflare released Clef 2, an Apache 2.0 decision model on a Qwen4 mixture-of-experts backbone. It reads text, JSON and up to 32 images, returns probabilities ",
+        "url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
+        "source": "MarkTechPost",
+        "importance": 3
+      },
+      {
+        "title": "Agent Anomaly Detection: Safeguarding agents across other clouds",
+        "one_line": "Agent Anomaly Detection now monitors ADK agents running across AWS, Azure, or on-premises by analyzing their traces and logs in your Google Cloud project. By in",
+        "url": "https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds/",
+        "source": "Google Developers",
+        "importance": 2
+      },
+      {
+        "title": "Check what your AI agents do before they do it, with Semantic governance policies",
+        "one_line": "Semantic governance policies enable developers to govern AI agents by evaluating every proposed tool call inline before execution. Operating via Agent Gateway, ",
+        "url": "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/",
+        "source": "Google Developers",
+        "importance": 2
+      },
+      {
+        "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+        "one_line": "50 points, 21 comments on Hacker News",
+        "url": "https://100toolkit.com/blog/uvb-76/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Researchers derailed AI cyberattacks with video games",
+        "one_line": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, re",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+        "source": "The Verge AI",
+        "importance": 2
+      },
+      {
+        "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+        "one_line": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on t",
+        "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "Real-world business test shows leading AI agents still cannot turn a profit",
+        "one_line": "Andon Labs gave three leading AI models—GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon—$1,000 per venture to start real businesses. None of the 15 startups ",
+        "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+        "one_line": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plu",
+        "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+        "source": "Simon Willison",
+        "importance": 1
+      },
+      {
+        "title": "datasette-auth-atproto 0.1",
+        "one_line": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette in",
+        "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+        "source": "Simon Willison",
+        "importance": 1
+      },
+      {
+        "title": "Google may have paused its work with data labeling startup Mercor",
+        "one_line": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+        "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+        "source": "TechCrunch AI",
+        "importance": 1
+      },
+      {
+        "title": "Free AI Mastering",
+        "one_line": "AI mastering that runs in your browser – no upload to master Discussion | Link",
+        "url": "https://www.producthunt.com/products/free-ai-mastering",
+        "source": "Product Hunt",
+        "importance": 1
+      }
+    ],
+    "Benchmarks & leaderboards": [],
+    "Research worth explaining": [
+      {
+        "title": "Trending on Hugging Face: ukisai/Swift-Qwen4-35B-A3B",
+        "one_line": "340 likes, pipeline: image-text-to-text",
+        "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+        "source": "Hugging Face trending",
+        "importance": 2
+      }
+    ],
+    "Business & industry": []
+  }
+}
