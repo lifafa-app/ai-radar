@@ -1,0 +1,277 @@
+{
+  "summary": "31 new items collected. Ranked by keywords because Gemini was not available.",
+  "two_reel_day": false,
+  "two_reel_reason": "",
+  "picks": [
+    {
+      "title": "We’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on.",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [],
+      "sources": [
+        "https://www.anthropic.com/news/anthropic-cyber-mission"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through ",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [],
+      "sources": [
+        "https://www.anthropic.com/news/genesis-mission-commitment"
+      ],
+      "verify": []
+    },
+    {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animati"
+      ],
+      "sources": [
+        "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+      ],
+      "verify": []
+    }
+  ],
+  "sections": {
+    "Model launches & updates": [],
+    "Apps & tools": [
+      {
+        "title": "We’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on.",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
+        "source": "Anthropic",
+        "importance": 5
+      },
+      {
+        "title": "Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through ",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/genesis-mission-commitment",
+        "source": "Anthropic",
+        "importance": 5
+      },
+      {
+        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "one_line": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 A",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+        "source": "Simon Willison",
+        "importance": 4
+      },
+      {
+        "title": "Ask HN: Has anyone written a complex software system with Claude?",
+        "one_line": "43 points, 74 comments on Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50876719",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Claude users’ biggest request is AI safety",
+        "one_line": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+        "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+        "one_line": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already not",
+        "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+        "one_line": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoo",
+        "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+        "one_line": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha says t",
+        "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+        "one_line": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+        "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+        "source": "TechCrunch AI",
+        "importance": 3
+      },
+      {
+        "title": "We’re publishing a new version of our Usage Policy. In this post, we summarize the changes we’ve made.",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/2026-usage-policy-update",
+        "source": "Anthropic",
+        "importance": 3
+      },
+      {
+        "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+        "one_line": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scrap",
+        "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+        "source": "Simon Willison",
+        "importance": 2
+      },
+      {
+        "title": "Young viewers are losing interest in AI-made content",
+        "one_line": "509 points, 615 comments on Hacker News",
+        "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "AI is writing the equivalent of the public internet every 15 days",
+        "one_line": "410 points, 261 comments on Hacker News",
+        "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+        "one_line": "301 points, 42 comments on Hacker News",
+        "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+        "one_line": "98 points, 65 comments on Hacker News",
+        "url": "https://www.air.security/blog-posts/ai-hulud",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Kaiser nurses set to strike over AI",
+        "one_line": "48 points, 30 comments on Hacker News",
+        "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "There’s more to the AI viking slop that’s circulating the internet",
+        "one_line": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+        "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      },
+      {
+        "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+        "one_line": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+        "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      },
+      {
+        "title": "What happened when Shanghai's AI industry grew too fast for the party to keep up",
+        "one_line": "China's leaders are putting political control first, unsettling the country's AI companies by making it clear that they're not free to grow unchecked. The artic",
+        "url": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+        "one_line": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining",
+        "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
+        "one_line": "AI is improving rapidly even on hard-to-evaluate tasks like philosophical reasoning and legal analysis. The gains just arrive later, Benjamin Todd argues in a w",
+        "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "How decades of human management research could guide the design of AI agent teams",
+        "one_line": "Stanford researchers want to apply decades of management research to AI agents. In early tests, an agent system designed around principles from organizational r",
+        "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
+        "one_line": "Aleph Alpha released Bienenelfe-Mini, an 11.9B English-German MoE model with 0.65B active parameters. It runs on 1 GPU, ships under Apache 2.0, and comes with o",
+        "url": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/",
+        "source": "MarkTechPost",
+        "importance": 2
+      },
+      {
+        "title": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
+        "one_line": "Google DeepMind released AlphaFold Kinome, an AlphaFold 3 based model that ranks which serine/threonine kinase phosphorylates a protein site. It ships 154.7M pr",
+        "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
+        "source": "MarkTechPost",
+        "importance": 2
+      },
+      {
+        "title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+        "one_line": "LLMs are trained in 2 phases. Pretraining predicts the next token over trillions of tokens. Post-training adds SFT, preference optimization and RL. Here is each",
+        "url": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
+        "source": "MarkTechPost",
+        "importance": 1
+      },
+      {
+        "title": "PixVerse V7",
+        "one_line": "A flagship AI video model for fast, precise production Discussion | Link",
+        "url": "https://www.producthunt.com/products/pixverse",
+        "source": "Product Hunt",
+        "importance": 1
+      },
+      {
+        "title": "Enio",
+        "one_line": "A local AI agent that does things on your computer Discussion | Link",
+        "url": "https://www.producthunt.com/products/enio",
+        "source": "Product Hunt",
+        "importance": 1
+      },
+      {
+        "title": "Searchlight",
+        "one_line": "Search Mac apps, files and your Codex and Claude threads Discussion | Link",
+        "url": "https://www.producthunt.com/products/searchlight-3",
+        "source": "Product Hunt",
+        "importance": 1
+      },
+      {
+        "title": "Google Antigravity v2.39.0",
+        "one_line": "Fork conversations and bring your own Gemini API key Discussion | Link",
+        "url": "https://www.producthunt.com/products/google-antigravity",
+        "source": "Product Hunt",
+        "importance": 1
+      }
+    ],
+    "Benchmarks & leaderboards": [],
+    "Research worth explaining": [
+      {
+        "title": "Trending on Hugging Face: google/magenta-realtime-3",
+        "one_line": "471 likes, pipeline: audio-to-audio",
+        "url": "https://huggingface.co/google/magenta-realtime-3",
+        "source": "Hugging Face trending",
+        "importance": 2
+      },
+      {
+        "title": "Trending on Hugging Face: sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+        "one_line": "498 likes, pipeline: image-text-to-text",
+        "url": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+        "source": "Hugging Face trending",
+        "importance": 2
+      }
+    ],
+    "Business & industry": []
+  }
+}
