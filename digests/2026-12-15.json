@@ -1,0 +1,345 @@
+{
+  "summary": "73 new items collected. Ranked by keywords because Gemini was not available.",
+  "two_reel_day": false,
+  "two_reel_reason": "",
+  "picks": [
+    {
+      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "OpenAI's new \"Skydive\" adds much faster computer use to the ChatGPT app for macOS. Instead of analyzing one screenshot at a time, the AI watches a live feed of the screen. The article OpenAI launches "
+      ],
+      "sources": [
+        "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/"
+      ],
+      "verify": []
+    },
+    {
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
+      ],
+      "sources": [
+        "https://openai.com/index/norad-tracks-santa-2026"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Trending on Hugging Face: deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "2667 likes, pipeline: image-text-to-text"
+      ],
+      "sources": [
+        "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      ],
+      "verify": []
+    }
+  ],
+  "sections": {
+    "Model launches & updates": [],
+    "Apps & tools": [
+      {
+        "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+        "one_line": "OpenAI's new \"Skydive\" adds much faster computer use to the ChatGPT app for macOS. Instead of analyzing one screenshot at a time, the AI watches a live feed of ",
+        "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+        "source": "The Decoder",
+        "importance": 5
+      },
+      {
+        "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+        "one_line": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday ",
+        "url": "https://openai.com/index/norad-tracks-santa-2026",
+        "source": "OpenAI",
+        "importance": 5
+      },
+      {
+        "title": "Gemini Agent",
+        "one_line": "601 points, 296 comments on Hacker News",
+        "url": "https://gemini.google/overview/agent/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+        "one_line": "141 points, 127 comments on Hacker News",
+        "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Claude now lets you create widgets on iOS and Android",
+        "one_line": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an a",
+        "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+        "one_line": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+        "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "Google’s new Gemini agent takes on Muse and Instinct",
+        "one_line": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+        "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+        "one_line": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it wou",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+        "source": "The Verge AI",
+        "importance": 4
+      },
+      {
+        "title": "Gemini AI is getting a Muse-like agentic makeover",
+        "one_line": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. W",
+        "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+        "source": "The Verge AI",
+        "importance": 4
+      },
+      {
+        "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
+        "one_line": "Claude Enterprise customers can now let an automatic router choose which model handles each chat. The article Claude Enterprise gets an automatic model router t",
+        "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Claude's new widgets hint at a future where you prompt your own phone OS",
+        "one_line": "Anthropic's Claude app can now turn a text prompt into a custom home screen widget for iPhone, iPad, or Android. The article Claude's new widgets hint at a futu",
+        "url": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks",
+        "one_line": "A strong AI model that delegates subtasks to a cheaper one beats two automatic model routers on agent tasks, according to Perplexity. The article Perplexity say",
+        "url": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
+        "one_line": "OpenAI has scrapped its separate \"Work\" mode, bringing more sophisticated agent features directly into regular ChatGPT conversations. For complex tasks, ChatGPT",
+        "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+        "one_line": "Google is turning Gemini into an everyday assistant that can act on its own. The new Gemini agent brings questions, plans, and background tasks into one ongoing",
+        "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "AI use is accelerating. So is the gap between companies.",
+        "one_line": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises",
+        "url": "https://openai.com/index/enterprise-ai-in-2027",
+        "source": "OpenAI",
+        "importance": 4
+      },
+      {
+        "title": "How scientists really use AI, according to new data",
+        "one_line": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+        "source": "Google AI",
+        "importance": 4
+      },
+      {
+        "title": "3 things we learned from 60 million AI interactions",
+        "one_line": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+        "source": "Google AI",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac",
+        "one_line": "OpenAI Skydive is a new ChatGPT desktop mode for macOS that streams live video of your screen to the model. It acts on voice or text and finishes OSWorld 2.1 ta",
+        "url": "https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/",
+        "source": "MarkTechPost",
+        "importance": 3
+      },
+      {
+        "title": "Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)",
+        "one_line": "Kimi K3.1 Pro and DeepSeek V4.1 Flash now run on 30+ inference hosts. We compare price, throughput, latency and agent-task error rates, plus hardware needs and ",
+        "url": "https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/",
+        "source": "MarkTechPost",
+        "importance": 3
+      },
+      {
+        "title": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls",
+        "one_line": "DeepSeek-V4.1-Flash-1214 is an MIT-licensed update to V4.1-Flash that adds desktop computer use and parallel tool calls. It scores 61.1 on Terminal-Bench 4.1, u",
+        "url": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
+        "source": "MarkTechPost",
+        "importance": 3
+      },
+      {
+        "title": "Claude Widgets",
+        "one_line": "Ask Claude for a custom Home Screen widget on your phone Discussion | Link",
+        "url": "https://www.producthunt.com/products/claude",
+        "source": "Product Hunt",
+        "importance": 3
+      },
+      {
+        "title": "Meet Skydive",
+        "one_line": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+        "url": "https://openai.com/index/meet-skydive",
+        "source": "OpenAI",
+        "importance": 3
+      },
+      {
+        "title": "Preserving human understanding in the age of superintelligence",
+        "one_line": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+        "url": "https://openai.com/index/preserving-human-understanding",
+        "source": "OpenAI",
+        "importance": 3
+      },
+      {
+        "title": "Is insurance the answer?",
+        "one_line": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+        "url": "https://openai.com/index/is-insurance-the-answer",
+        "source": "OpenAI",
+        "importance": 3
+      },
+      {
+        "title": "Tuning evaluation metrics to your agent's domain",
+        "one_line": "Built-in AutoRaters give you zero-setup triage across simulated and production agent traces, but hill-climbing prompt, tool, and harness fixes needs metrics tun",
+        "url": "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/",
+        "source": "Google Developers",
+        "importance": 2
+      },
+      {
+        "title": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
+        "one_line": "Researchers from MIT Media Lab (Project NANDA), Cisco (AGNTCY), and Google have published a joint architecture connecting enterprise AI Catalogs, SMBs, and indi",
+        "url": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+        "source": "Google Developers",
+        "importance": 2
+      },
+      {
+        "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+        "one_line": "283 points, 443 comments on Hacker News",
+        "url": "https://twitter.com/paulg/status/2132515722815316160",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
+        "one_line": "120 points, 102 comments on Hacker News",
+        "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Brazil's Nubank will provide an MCP server for AI agents",
+        "one_line": "108 points, 53 comments on Hacker News",
+        "url": "https://nu-mcp.nubank.com.br/?lang=en",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "3M open-weight models, and what's inside one",
+        "one_line": "82 points, 20 comments on Hacker News",
+        "url": "https://ngrok.com/blog/open-weight-models",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Nvidia reportedly pauses AI chip shipments to China",
+        "one_line": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+        "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      },
+      {
+        "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+        "one_line": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+        "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      },
+      {
+        "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+        "one_line": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+        "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      },
+      {
+        "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+        "one_line": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+        "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      }
+    ],
+    "Benchmarks & leaderboards": [],
+    "Research worth explaining": [
+      {
+        "title": "Trending on Hugging Face: deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "one_line": "2667 likes, pipeline: image-text-to-text",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "source": "Hugging Face trending",
+        "importance": 4
+      },
+      {
+        "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+        "one_line": "",
+        "url": "https://huggingface.co/blog/phonon-small",
+        "source": "Hugging Face blog",
+        "importance": 2
+      },
+      {
+        "title": "Trending on Hugging Face: thinkingmachines/Inkling-2-Mini-Base",
+        "one_line": "406 likes, pipeline: image-text-to-text",
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+        "source": "Hugging Face trending",
+        "importance": 2
+      },
+      {
+        "title": "Trending on Hugging Face: SteelmanLabs/Dexter-1-0.8B",
+        "one_line": "450 likes, pipeline: robotics",
+        "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+        "source": "Hugging Face trending",
+        "importance": 2
+      }
+    ],
+    "Business & industry": [
+      {
+        "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+        "one_line": "Perplexity's pivot to enterprise AI is working.",
+        "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+        "one_line": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+        "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      }
+    ]
+  }
+}
