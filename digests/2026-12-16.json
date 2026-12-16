@@ -1,0 +1,344 @@
+{
+  "summary": "61 new items collected. Ranked by keywords because Gemini was not available.",
+  "two_reel_day": false,
+  "two_reel_reason": "",
+  "picks": [
+    {
+      "title": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [],
+      "sources": [
+        "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+      ],
+      "verify": []
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation."
+      ],
+      "sources": [
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Introducing Lyria 4 in Google Flow Music",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "Lyria 4 launches in Google Flow Music with precise editing, audio references, stem separation, lyric translation, and more."
+      ],
+      "sources": [
+        "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/"
+      ],
+      "verify": []
+    }
+  ],
+  "sections": {
+    "Model launches & updates": [
+      {
+        "title": "Introducing Lyria 4 in Google Flow Music",
+        "one_line": "Lyria 4 launches in Google Flow Music with precise editing, audio references, stem separation, lyric translation, and more.",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+        "source": "Google DeepMind",
+        "importance": 5
+      }
+    ],
+    "Apps & tools": [
+      {
+        "title": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+        "source": "Anthropic",
+        "importance": 5
+      },
+      {
+        "title": "How Gemini 4 is helping scientists accelerate their research",
+        "one_line": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+        "source": "Google AI",
+        "importance": 5
+      },
+      {
+        "title": "We call upon Congress to protect open source and open-weight A.I.",
+        "one_line": "802 points, 274 comments on Hacker News",
+        "url": "https://openintelligence.foundation/protect-open-models/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Gemini Decision 2",
+        "one_line": "424 points, 122 comments on Hacker News",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+        "one_line": "218 points, 116 comments on Hacker News",
+        "url": "https://jo3-l.dev/posts/chonky-sdk/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+        "one_line": "150 points, 103 comments on Hacker News",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
+        "one_line": "91 points, 9 comments on Hacker News",
+        "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Gemini’s computer use is now free on Mac",
+        "one_line": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+        "source": "The Verge AI",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
+        "one_line": "Anthropic has twice refused to give the UK Parliament an unredacted copy of METR's safety report. The company declined even to let lawmakers review it in confid",
+        "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
+        "one_line": "The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, acco",
+        "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Google opens background Computer Use to free Gemini Mac users",
+        "one_line": "Google has opened up Computer Use in the free Gemini app for Mac. The AI can fill out web forms or edit photos in the background, leaving your screen and mouse ",
+        "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Deepseek's newest model beat rivals on hacking performance and price",
+        "one_line": "Deepseek V4.1 Flash 1214 tops the Blackbox Arena leaderboard. The open-weights model solved 37 of 100 hacking tasks, beating Amazon's Ergo 1.0 and Anthropic's C",
+        "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
+        "one_line": "Kling AI has released Kling 4.5 Preview. The new video model generates clips from 3 to 45 seconds long in a single pass, complete with lip-synced dialogue in do",
+        "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "How Meesho lets AI clear low-risk pull requests",
+        "one_line": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+        "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+        "source": "OpenAI",
+        "importance": 4
+      },
+      {
+        "title": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government ",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+        "source": "Anthropic",
+        "importance": 4
+      },
+      {
+        "title": "A more helpful creative agent in Google Flow",
+        "one_line": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+        "source": "Google AI",
+        "importance": 4
+      },
+      {
+        "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
+        "one_line": "Alibaba OpenGuardrail is an open-source service that turns agent-submitted evidence into ALLOW or DENY decisions. It gates MCP tool calls, file deletions and pr",
+        "url": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
+        "source": "MarkTechPost",
+        "importance": 3
+      },
+      {
+        "title": "The judgement bubble",
+        "one_line": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+        "url": "https://openai.com/index/the-judgement-bubble",
+        "source": "OpenAI",
+        "importance": 3
+      },
+      {
+        "title": "Dynamic Weird Machine Programming",
+        "one_line": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previous",
+        "url": "https://openai.com/index/dynamic-weird-machine-programming",
+        "source": "OpenAI",
+        "importance": 3
+      },
+      {
+        "title": "Lyria 4: Evolving music generation into co-production",
+        "one_line": "Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+        "source": "Google DeepMind",
+        "importance": 3
+      },
+      {
+        "title": "Google AI Studio: Publish more, see your data, track usage",
+        "one_line": "Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Databas",
+        "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
+        "source": "Google Developers",
+        "importance": 2
+      },
+      {
+        "title": "Did the user ask for this? Securing AI agents against intent hijacking with Semantic governance policies",
+        "one_line": "Semantic governance policies protect AI agents from indirect prompt injection and intent hijacking by validating every proposed tool call against user intent an",
+        "url": "https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/",
+        "source": "Google Developers",
+        "importance": 2
+      },
+      {
+        "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+        "one_line": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of thei",
+        "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+        "source": "Simon Willison",
+        "importance": 2
+      },
+      {
+        "title": "datasette-agent-sandbox-sprites 0.1a0",
+        "one_line": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Spr",
+        "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+        "source": "Simon Willison",
+        "importance": 2
+      },
+      {
+        "title": "datasette-agent-sandbox 0.1a0",
+        "one_line": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing",
+        "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+        "source": "Simon Willison",
+        "importance": 2
+      },
+      {
+        "title": "Go Contributions in the LLM Era",
+        "one_line": "438 points, 153 comments on Hacker News",
+        "url": "https://go.dev/blog/llm-era",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "AI was cheap until we couldn't work without it",
+        "one_line": "248 points, 282 comments on Hacker News",
+        "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "AI attack tools are making margin calls on tech debt",
+        "one_line": "222 points, 142 comments on Hacker News",
+        "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Way faster lossless compression with LLMs",
+        "one_line": "136 points, 66 comments on Hacker News",
+        "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Browser in the Agent API",
+        "one_line": "91 points, 57 comments on Hacker News",
+        "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+        "one_line": "69 points, 71 comments on Hacker News",
+        "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+        "one_line": "55 points, 3 comments on Hacker News",
+        "url": "https://arxiv.org/abs/2612.19018",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
+        "one_line": "42 points, 32 comments on Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50903238",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+        "one_line": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+        "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      },
+      {
+        "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+        "one_line": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision ",
+        "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      },
+      {
+        "title": "A new kind of cyberattack is targeting coding agents",
+        "one_line": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+        "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      }
+    ],
+    "Benchmarks & leaderboards": [],
+    "Research worth explaining": [
+      {
+        "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+        "one_line": "",
+        "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+        "source": "Hugging Face blog",
+        "importance": 2
+      },
+      {
+        "title": "Trending on Hugging Face: Cloudflare/clef-2",
+        "one_line": "426 likes, pipeline: image-text-to-text",
+        "url": "https://huggingface.co/Cloudflare/clef-2",
+        "source": "Hugging Face trending",
+        "importance": 2
+      }
+    ],
+    "Business & industry": [
+      {
+        "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+        "one_line": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+        "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      }
+    ]
+  }
+}
