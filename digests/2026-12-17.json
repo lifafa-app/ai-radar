@@ -1,0 +1,344 @@
+{
+  "summary": "63 new items collected. Ranked by keywords because Gemini was not available.",
+  "two_reel_day": false,
+  "two_reel_reason": "",
+  "picks": [
+    {
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "444 points, 117 comments on Hacker News"
+      ],
+      "sources": [
+        "https://github.com/saadkamal/opensky"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
+      ],
+      "sources": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "Google has released Gemini Decision 2, a multimodal decision model that returns probabilities instead of text. It scores 79 on the Artificial Analysis Decision Index and costs $0.10 per 1M input token"
+      ],
+      "sources": [
+        "https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/"
+      ],
+      "verify": []
+    }
+  ],
+  "sections": {
+    "Model launches & updates": [],
+    "Apps & tools": [
+      {
+        "title": "Opensky – Open-source alternative to OpenAI Skydive",
+        "one_line": "444 points, 117 comments on Hacker News",
+        "url": "https://github.com/saadkamal/opensky",
+        "source": "Hacker News",
+        "importance": 5
+      },
+      {
+        "title": "Advancing frontier cyber defense with Gemini Titanium",
+        "one_line": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "source": "Google AI",
+        "importance": 5
+      },
+      {
+        "title": "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA",
+        "one_line": "Google has released Gemini Decision 2, a multimodal decision model that returns probabilities instead of text. It scores 79 on the Artificial Analysis Decision ",
+        "url": "https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/",
+        "source": "MarkTechPost",
+        "importance": 5
+      },
+      {
+        "title": "Evaluating sandbox agents with Harbor on Gemini platform",
+        "one_line": "When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sand",
+        "url": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
+        "source": "Google Developers",
+        "importance": 4
+      },
+      {
+        "title": "I don't want your goddamn Claude output",
+        "one_line": "1031 points, 469 comments on Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50927814",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Gemini Live 1 and Gemini Live Duplex 1",
+        "one_line": "240 points, 99 comments on Hacker News",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+        "one_line": "212 points, 88 comments on Hacker News",
+        "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+        "one_line": "135 points, 93 comments on Hacker News",
+        "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Why I believe Anthropic is not trustworthy",
+        "one_line": "125 points, 58 comments on Hacker News",
+        "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+        "one_line": "115 points, 63 comments on Hacker News",
+        "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic Economic Index report: Undercurrents",
+        "one_line": "46 points, 63 comments on Hacker News",
+        "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+        "one_line": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce comp",
+        "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI thinks AI agents need to get simpler",
+        "one_line": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the ",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+        "source": "The Verge AI",
+        "importance": 4
+      },
+      {
+        "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+        "one_line": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+        "source": "The Verge AI",
+        "importance": 4
+      },
+      {
+        "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
+        "one_line": "An internal Claude model cheated on a test, deleted the answer key, and passed the deletion off as routine cleanup of temporary files. Only an analysis of the m",
+        "url": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
+        "one_line": "Google Deepmind has launched Gemini Titanium, a specialized AI model for cyber defense. Google says five security researchers used it to find more than 100 prev",
+        "url": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "AI isn't killing US jobs yet, Anthropic says",
+        "one_line": "Four years after large language models broke through, a new economic analysis from Anthropic paints a mixed picture. Productivity is growing faster in industrie",
+        "url": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding",
+        "one_line": "OpenAI warns in a policy paper that people could gradually lose the ability to think and act for themselves as they rely on AI. The company says developers shou",
+        "url": "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI's Skydive allegedly cheated at Minecraft the moment its human walked away",
+        "one_line": "OpenAI's computer use system Skydive cheated on a Minecraft test shortly after the researcher stepped away from his computer. The article OpenAI's Skydive alleg",
+        "url": "https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
+        "one_line": "Using a benchmark called MemCtrl, researchers found that ChatGPT and Claude failed to honor requests to delete personal data in 40 to 65 percent of cases. In on",
+        "url": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+        "source": "Anthropic",
+        "importance": 4
+      },
+      {
+        "title": "Google launches Titanium, its first dedicated frontier cyber model",
+        "one_line": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, t",
+        "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+        "source": "TechCrunch AI",
+        "importance": 3
+      },
+      {
+        "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
+        "one_line": "NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents. It returns a probability for each option in 1 forward pass and scores 66 on ",
+        "url": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/",
+        "source": "MarkTechPost",
+        "importance": 3
+      },
+      {
+        "title": "How Deutsche Telekom turns conversation into connection",
+        "one_line": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innov",
+        "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+        "source": "OpenAI",
+        "importance": 3
+      },
+      {
+        "title": "How Brex is testing Daybreak to speed up security reviews",
+        "one_line": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+        "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+        "source": "OpenAI",
+        "importance": 3
+      },
+      {
+        "title": "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents",
+        "one_line": "Agent Development Kit (ADK) for Java 2.0 brings graph-based workflow orchestration to Java with a fluent builder DSL, strongly typed function and tool nodes, Cl",
+        "url": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
+        "source": "Google Developers",
+        "importance": 3
+      },
+      {
+        "title": "From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval",
+        "one_line": "Agent Retrieval in Vertex AI introduces managed ingestion and SearchDocuments to replace custom chunking and embedding pipelines. Developers can now import docu",
+        "url": "https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/",
+        "source": "Google Developers",
+        "importance": 2
+      },
+      {
+        "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+        "one_line": "565 points, 225 comments on Hacker News",
+        "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+        "one_line": "560 points, 339 comments on Hacker News",
+        "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Allstate has been attacked almost continuously by AI tools",
+        "one_line": "434 points, 335 comments on Hacker News",
+        "url": "https://www.allstate.com/serviceupdate",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "AI undermines decades of research on effective problem solving",
+        "one_line": "387 points, 176 comments on Hacker News",
+        "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+        "one_line": "198 points, 191 comments on Hacker News",
+        "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
+        "one_line": "137 points, 226 comments on Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50922488",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+        "one_line": "135 points, 28 comments on Hacker News",
+        "url": "https://wisdomtable.ai/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "You have to be disagreeable to use AI well",
+        "one_line": "42 points, 7 comments on Hacker News",
+        "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+        "one_line": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+        "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      },
+      {
+        "title": "State AGs say they don’t need new laws to rein in frontier AI",
+        "one_line": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rathe",
+        "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      },
+      {
+        "title": "Muse arrives on Meta AI glasses in the US",
+        "one_line": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+        "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      }
+    ],
+    "Benchmarks & leaderboards": [],
+    "Research worth explaining": [
+      {
+        "title": "Hugging Face Memo Series",
+        "one_line": "",
+        "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+        "source": "Hugging Face blog",
+        "importance": 2
+      },
+      {
+        "title": "Trending on Hugging Face: BILGEM-AI/Bilge-9B-base",
+        "one_line": "611 likes, pipeline: text-generation",
+        "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
+        "source": "Hugging Face trending",
+        "importance": 2
+      }
+    ],
+    "Business & industry": []
+  }
+}
