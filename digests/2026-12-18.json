@@ -1,0 +1,343 @@
+{
+  "summary": "71 new items collected. Ranked by keywords because Gemini was not available.",
+  "two_reel_day": false,
+  "two_reel_reason": "",
+  "picks": [
+    {
+      "title": "Research Mistral 5. Nano and Flash December 17, 2026 By Mistral",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [],
+      "sources": [
+        "https://mistral.ai/news/mistral-5/"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research. It can work alone or as a team of agents sharing the same weights. For developers, the draw is cost: Vals AI me"
+      ],
+      "sources": [
+        "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per "
+      ],
+      "sources": [
+        "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/"
+      ],
+      "verify": []
+    }
+  ],
+  "sections": {
+    "Model launches & updates": [
+      {
+        "title": "Introducing EmbeddingGemma for Biomedicine",
+        "one_line": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+        "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+        "source": "Google AI",
+        "importance": 5
+      }
+    ],
+    "Apps & tools": [
+      {
+        "title": "Research Mistral 5. Nano and Flash December 17, 2026 By Mistral",
+        "one_line": "",
+        "url": "https://mistral.ai/news/mistral-5/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
+        "one_line": "Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research. It can work alone or as a team of agents sharing the same weights. For ",
+        "url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
+        "source": "MarkTechPost",
+        "importance": 5
+      },
+      {
+        "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
+        "one_line": "Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. It reports 0.923 AUPRC on SecDetec",
+        "url": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
+        "source": "MarkTechPost",
+        "importance": 5
+      },
+      {
+        "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
+        "one_line": "Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-",
+        "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
+        "source": "Google Developers",
+        "importance": 4
+      },
+      {
+        "title": "Claude Conjectures",
+        "one_line": "493 points, 286 comments on Hacker News",
+        "url": "https://www.anthropic.com/conjectures",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+        "one_line": "399 points, 186 comments on Hacker News",
+        "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+        "one_line": "314 points, 337 comments on Hacker News",
+        "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Mistral 5 Flash and Nano",
+        "one_line": "307 points, 9 comments on Hacker News",
+        "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "New Mistral Model",
+        "one_line": "129 points, 26 comments on Hacker News",
+        "url": "https://twitter.com/MistralAI/status/2133584867233268201",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Mistral 5 Flash",
+        "one_line": "81 points, 10 comments on Hacker News",
+        "url": "https://docs.mistral.ai/models/mistral-5-flash",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+        "one_line": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+        "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+        "one_line": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims ",
+        "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "Mistral takes aim at China’s open AI dominance with two new models",
+        "one_line": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets i",
+        "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "Claude will now let you trigger tasks and write emails by voice",
+        "one_line": "Claude can also now live translate a conversation with another person",
+        "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+        "one_line": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+        "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+        "one_line": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model ",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+        "source": "The Verge AI",
+        "importance": 4
+      },
+      {
+        "title": "You can use Claude to dictate text in other apps and websites now",
+        "one_line": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rathe",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+        "source": "The Verge AI",
+        "importance": 4
+      },
+      {
+        "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
+        "one_line": "Anthropic has added \"Quick Write\" to Claude's desktop app. Mac, Windows, and Linux users can dictate directly into almost any app with a keyboard shortcut, and ",
+        "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic publishes hundreds of AI-generated biology hypotheses",
+        "one_line": "Anthropic has published hundreds of hypotheses in biology generated by AI agents as part of its \"Claude Conjectures\" program and is offering researchers $120,00",
+        "url": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
+        "one_line": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard (MHS) to robotics and industrial automation. The model-agnostic standa",
+        "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
+        "one_line": "OpenAI's donut-shaped AI speaker won't launch until March at the earliest, possibly April, according to The Information. One source blames supply chain issues. ",
+        "url": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
+        "one_line": "A Tsinghua University mathematician used OpenAI's GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography, which helps secure Bitcoin, web ",
+        "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
+        "one_line": "OpenAI described a technique called \"Dynamic Weird Machine Programming\" that lets GPT-6 Cyber adapt exploit code in real time to a target system's memory state ",
+        "url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "PerfectTed is making AI everyone’s advantage",
+        "one_line": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+        "url": "https://openai.com/business/customer-stories/perfectted",
+        "source": "OpenAI",
+        "importance": 4
+      },
+      {
+        "title": "A new fund to help scientists validate AI-generated ideas",
+        "one_line": "We're launching a research activation fund to help global scientists use AI to speed up life-saving, world-changing breakthroughs.",
+        "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+        "source": "Google DeepMind",
+        "importance": 4
+      },
+      {
+        "title": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support",
+        "one_line": "TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint, at ",
+        "url": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
+        "source": "MarkTechPost",
+        "importance": 3
+      },
+      {
+        "title": "Gemini Live 1 & Gemini Live Duplex 1",
+        "one_line": "Real-time AI that sees, listens and speaks simultaneously Discussion | Link",
+        "url": "https://www.producthunt.com/products/google",
+        "source": "Product Hunt",
+        "importance": 3
+      },
+      {
+        "title": "Global post-election report",
+        "one_line": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+        "url": "https://openai.com/index/global-post-election-report",
+        "source": "OpenAI",
+        "importance": 3
+      },
+      {
+        "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+        "one_line": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+        "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+        "source": "Google AI",
+        "importance": 3
+      },
+      {
+        "title": "What artists taught us about creative tools in 2026",
+        "one_line": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+        "source": "Google DeepMind",
+        "importance": 3
+      },
+      {
+        "title": "AI companies said the quiet part out loud",
+        "one_line": "125 points, 163 comments on Hacker News",
+        "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "If AI takes all the jobs, what will people do all day?",
+        "one_line": "110 points, 302 comments on Hacker News",
+        "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "The Shrinking Half-Life of an Inference Advantage",
+        "one_line": "50 points, 5 comments on Hacker News",
+        "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws",
+        "one_line": "41 points, 6 comments on Hacker News",
+        "url": "https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+        "one_line": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+        "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      }
+    ],
+    "Benchmarks & leaderboards": [],
+    "Research worth explaining": [
+      {
+        "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+        "one_line": "",
+        "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+        "source": "Hugging Face blog",
+        "importance": 2
+      },
+      {
+        "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+        "one_line": "",
+        "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+        "source": "Hugging Face blog",
+        "importance": 2
+      },
+      {
+        "title": "Trending on Hugging Face: mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "one_line": "827 likes, pipeline: n/a",
+        "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "source": "Hugging Face trending",
+        "importance": 2
+      },
+      {
+        "title": "Trending on Hugging Face: LoyalAI/loyal-6gb",
+        "one_line": "423 likes, pipeline: text-generation",
+        "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+        "source": "Hugging Face trending",
+        "importance": 2
+      }
+    ],
+    "Business & industry": []
+  }
+}
