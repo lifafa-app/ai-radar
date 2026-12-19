@@ -1,0 +1,345 @@
+{
+  "summary": "65 new items collected. Ranked by keywords because Gemini was not available.",
+  "two_reel_day": false,
+  "two_reel_reason": "",
+  "picks": [
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
+      ],
+      "sources": [
+        "https://openai.com/index/introducing-gpt-live-1-2"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "273 points, 122 comments on Hacker News"
+      ],
+      "sources": [
+        "https://github.com/web-casa/divemakeup"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on th"
+      ],
+      "sources": [
+        "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/"
+      ],
+      "verify": []
+    }
+  ],
+  "sections": {
+    "Model launches & updates": [
+      {
+        "title": "Introducing GPT-Live-1.2 with full-duplex video",
+        "one_line": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2",
+        "source": "OpenAI",
+        "importance": 5
+      }
+    ],
+    "Apps & tools": [
+      {
+        "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+        "one_line": "273 points, 122 comments on Hacker News",
+        "url": "https://github.com/web-casa/divemakeup",
+        "source": "Hacker News",
+        "importance": 5
+      },
+      {
+        "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+        "one_line": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setti",
+        "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+        "source": "The Decoder",
+        "importance": 5
+      },
+      {
+        "title": "How we built Intelligent UI in ChatGPT",
+        "one_line": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+        "url": "https://openai.com/index/how-we-built-intelligent-ui",
+        "source": "OpenAI",
+        "importance": 5
+      },
+      {
+        "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+        "one_line": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+        "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+        "source": "OpenAI",
+        "importance": 5
+      },
+      {
+        "title": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude impro",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "source": "Anthropic",
+        "importance": 5
+      },
+      {
+        "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
+        "one_line": "Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6.7B active), open-weight MoE previews with 1M-token context, co-pre",
+        "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
+        "source": "MarkTechPost",
+        "importance": 5
+      },
+      {
+        "title": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
+        "one_line": "CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer. Teams can self-host it on Kubernetes, bring their o",
+        "url": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
+        "source": "MarkTechPost",
+        "importance": 5
+      },
+      {
+        "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
+        "one_line": "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help devel",
+        "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+        "source": "Google Developers",
+        "importance": 4
+      },
+      {
+        "title": "llm-openai-via-codex 0.1a1",
+        "one_line": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to pr",
+        "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+        "source": "Simon Willison",
+        "importance": 4
+      },
+      {
+        "title": "Gemini Helium",
+        "one_line": "615 points, 488 comments on Hacker News",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic's Rattle Language",
+        "one_line": "577 points, 358 comments on Hacker News",
+        "url": "https://github.com/anthropics/rattle",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Three bugs in Anthropic's verified Rattle parser",
+        "one_line": "226 points, 56 comments on Hacker News",
+        "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+        "one_line": "204 points, 75 comments on Hacker News",
+        "url": "https://github.com/V3sr/chonk.cpp",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Gemini Helium",
+        "one_line": "87 points, 20 comments on Hacker News",
+        "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "one_line": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+        "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+        "one_line": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of deve",
+        "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI adds live video chat to ChatGPT",
+        "one_line": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+        "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "ChatGPT’s Skydive voice control is now on Windows",
+        "one_line": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, Ope",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+        "source": "The Verge AI",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+        "one_line": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+        "source": "The Verge AI",
+        "importance": 4
+      },
+      {
+        "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+        "one_line": "OpenAI has replaced its Advanced Voice Mode with GPT-Live-1.2, a voice model that natively processes live video. ChatGPT can now respond to what it sees on came",
+        "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
+        "one_line": "The UK Parliament is stepping up pressure on Anthropic over METR's redacted safety report. Committee chair Liam Byrne wants access to the report in a secure rea",
+        "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
+        "one_line": "Mistral released two new open-weight models, Mistral 5 Flash and Nano, that outperform its flagship Large 4 despite being much smaller. Flash scored 40 points o",
+        "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
+        "one_line": "Perplexity is launching \"Perplexity for Engineering,\" a set of coding agents that puts the company up against Claude Code and OpenAI's Codex. The article Perple",
+        "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "one_line": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+        "url": "https://openai.com/index/human-oversight-of-ai-research",
+        "source": "OpenAI",
+        "importance": 4
+      },
+      {
+        "title": "From better models to faster inference with Etched",
+        "one_line": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+        "url": "https://openai.com/index/faster-inference-with-etched",
+        "source": "OpenAI",
+        "importance": 4
+      },
+      {
+        "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+        "one_line": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+        "source": "Google AI",
+        "importance": 4
+      },
+      {
+        "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
+        "one_line": "Nous Research has launched an official app for its open-source Hermes agent on iPhone, iPad, and Android. The app supports routines, voice conversations, and gr",
+        "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
+        "source": "The Decoder",
+        "importance": 3
+      },
+      {
+        "title": "Introducing GLM 5.4 on Amazon Bedrock",
+        "one_line": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it",
+        "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+        "source": "AWS Machine Learning",
+        "importance": 3
+      },
+      {
+        "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+        "one_line": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+        "url": "https://openai.com/business/customer-stories/qodo",
+        "source": "OpenAI",
+        "importance": 3
+      },
+      {
+        "title": "Market beyond your means",
+        "one_line": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+        "url": "https://openai.com/index/market-beyond-your-means",
+        "source": "OpenAI",
+        "importance": 3
+      },
+      {
+        "title": "Self evolving AI in practice: Six emerging enterprise patterns",
+        "one_line": "This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimizatio",
+        "url": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+        "source": "Google Developers",
+        "importance": 2
+      },
+      {
+        "title": "Lies, Damned Lies, and AI Benchmarks",
+        "one_line": "483 points, 175 comments on Hacker News",
+        "url": "https://hamel.dev/blog/posts/benchmarks/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Ask HN: What is the point of LICENCE in the AI age?",
+        "one_line": "147 points, 219 comments on Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50954030",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+        "one_line": "133 points, 215 comments on Hacker News",
+        "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+        "one_line": "105 points, 57 comments on Hacker News",
+        "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+        "source": "Hacker News",
+        "importance": 2
+      }
+    ],
+    "Benchmarks & leaderboards": [],
+    "Research worth explaining": [
+      {
+        "title": "Trending on Hugging Face: unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+        "one_line": "442 likes, pipeline: image-text-to-text",
+        "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+        "source": "Hugging Face trending",
+        "importance": 4
+      },
+      {
+        "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+        "one_line": "",
+        "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+        "source": "Hugging Face blog",
+        "importance": 2
+      },
+      {
+        "title": "Trending on Hugging Face: mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "one_line": "556 likes, pipeline: image-text-to-text",
+        "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "source": "Hugging Face trending",
+        "importance": 2
+      },
+      {
+        "title": "Trending on Hugging Face: apple/FLiTo",
+        "one_line": "433 likes, pipeline: image-to-3d",
+        "url": "https://huggingface.co/apple/FLiTo",
+        "source": "Hugging Face trending",
+        "importance": 2
+      }
+    ],
+    "Business & industry": []
+  }
+}
