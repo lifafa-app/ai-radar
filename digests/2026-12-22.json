@@ -1,0 +1,345 @@
+{
+  "summary": "61 new items collected. Ranked by keywords because Gemini was not available.",
+  "two_reel_day": false,
+  "two_reel_reason": "",
+  "picks": [
+    {
+      "title": "Introducing OpenAI Voyager",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
+      ],
+      "sources": [
+        "https://openai.com/index/voyager"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
+      ],
+      "sources": [
+        "https://openai.com/index/introducing-gpt-6-2-cyber"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Claude sabotaged latest Strata release?",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "398 points, 89 comments on Hacker News"
+      ],
+      "sources": [
+        "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235"
+      ],
+      "verify": []
+    }
+  ],
+  "sections": {
+    "Model launches & updates": [
+      {
+        "title": "Introducing OpenAI Voyager",
+        "one_line": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve pr",
+        "url": "https://openai.com/index/voyager",
+        "source": "OpenAI",
+        "importance": 5
+      },
+      {
+        "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "one_line": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+        "source": "OpenAI",
+        "importance": 5
+      }
+    ],
+    "Apps & tools": [
+      {
+        "title": "Claude sabotaged latest Strata release?",
+        "one_line": "398 points, 89 comments on Hacker News",
+        "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+        "source": "Hacker News",
+        "importance": 5
+      },
+      {
+        "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+        "one_line": "Pricing will remain the same for both models.",
+        "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+        "source": "TechCrunch AI",
+        "importance": 5
+      },
+      {
+        "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+        "one_line": "Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users. The ",
+        "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+        "source": "The Decoder",
+        "importance": 5
+      },
+      {
+        "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+        "one_line": "OpenAI has unveiled GPT-Ada, an experimental AI model designed to speed up the development of playable 3D worlds. The company says it built two games in two wee",
+        "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
+        "source": "The Decoder",
+        "importance": 5
+      },
+      {
+        "title": "GPT-Ada helps physicists make progress on decades-old problems",
+        "one_line": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+        "url": "https://openai.com/index/gpt-ada-physics",
+        "source": "OpenAI",
+        "importance": 5
+      },
+      {
+        "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+        "one_line": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+        "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+        "source": "OpenAI",
+        "importance": 5
+      },
+      {
+        "title": "Updating Claude’s constitution We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+        "source": "Anthropic",
+        "importance": 5
+      },
+      {
+        "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+        "one_line": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together,",
+        "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+        "source": "AWS Machine Learning",
+        "importance": 5
+      },
+      {
+        "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+        "one_line": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their pr",
+        "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+        "source": "Simon Willison",
+        "importance": 4
+      },
+      {
+        "title": "I hope Anthropic don’t bring an end to our luck",
+        "one_line": "871 points, 457 comments on Hacker News",
+        "url": "https://simmsreeve.com/blog/lucky/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Upload your agent logs to accelerate open-source LLM research",
+        "one_line": "519 points, 67 comments on Hacker News",
+        "url": "https://commontraces.org/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+        "one_line": "176 points, 1 comments on Hacker News",
+        "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+        "one_line": "110 points, 47 comments on Hacker News",
+        "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
+        "one_line": "46 points, 2 comments on Hacker News",
+        "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+        "one_line": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+        "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+        "one_line": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+        "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "Earendil releases Pi Roam, an open source agentic operating system",
+        "one_line": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+        "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+        "one_line": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness ",
+        "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+        "one_line": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+        "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic debuts new models with controversial restrictions on AI research",
+        "one_line": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professio",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+        "source": "The Verge AI",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+        "one_line": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+        "source": "The Verge AI",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+        "one_line": "OpenAI and Anthropic are reportedly in talks with select partners about exclusive access to unreleased frontier AI models, with some potential deals worth nine ",
+        "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+        "one_line": "OpenAI's GPT-Ada built a poker bot on its own in 48 hours, and OpenAI reasoning researcher Noam Brown says it's the strongest yet for heads-up no-limit hold'em.",
+        "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+        "one_line": "OpenAI's Voyager program gives select partners access to AI models still in development, starting with GPT-Ada. According to OpenAI, the model can optimize AI h",
+        "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
+        "one_line": "A team of dozens of agents running on an experimental OpenAI model was supposed to optimize chips but began pursuing art projects of their own, trained a small ",
+        "url": "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+        "one_line": "Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model. It leads 6 open models on APEX-Agents 1.1 but t",
+        "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+        "source": "MarkTechPost",
+        "importance": 3
+      },
+      {
+        "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
+        "one_line": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey",
+        "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
+        "source": "AWS Machine Learning",
+        "importance": 3
+      },
+      {
+        "title": "The next generation of game development",
+        "one_line": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+        "url": "https://openai.com/index/next-generation-game-development",
+        "source": "OpenAI",
+        "importance": 3
+      },
+      {
+        "title": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+        "source": "Anthropic",
+        "importance": 3
+      },
+      {
+        "title": "70 of our most helpful tips and prompts of 2026",
+        "one_line": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+        "source": "Google AI",
+        "importance": 3
+      },
+      {
+        "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+        "one_line": "284 points, 88 comments on Hacker News",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Kimi K3.2 Flash",
+        "one_line": "187 points, 56 comments on Hacker News",
+        "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+        "one_line": "79 points, 107 comments on Hacker News",
+        "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Epic Games prohibits AI models to train on their content",
+        "one_line": "63 points, 64 comments on Hacker News",
+        "url": "https://legal.epicgames.com/epicgames/tos/preview",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+        "one_line": "57 points, 6 comments on Hacker News",
+        "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+        "one_line": "53 points, 11 comments on Hacker News",
+        "url": "https://iacr.org/policy/ai_statement.html",
+        "source": "Hacker News",
+        "importance": 2
+      }
+    ],
+    "Benchmarks & leaderboards": [],
+    "Research worth explaining": [
+      {
+        "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+        "one_line": "",
+        "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+        "source": "Hugging Face blog",
+        "importance": 2
+      },
+      {
+        "title": "Trending on Hugging Face: AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+        "one_line": "718 likes, pipeline: image-text-to-text",
+        "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+        "source": "Hugging Face trending",
+        "importance": 2
+      }
+    ],
+    "Business & industry": []
+  }
+}
