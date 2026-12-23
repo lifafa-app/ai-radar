@@ -1,0 +1,343 @@
+{
+  "summary": "65 new items collected. Ranked by keywords because Gemini was not available.",
+  "two_reel_day": false,
+  "two_reel_reason": "",
+  "picks": [
+    {
+      "title": "Research Introducing Mistral Multimodal Embed Mistral Multimodal Embed, aka Clipstral, is an open-weight 1.2B multimodal embedding model for images, videos and ",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [],
+      "sources": [
+        "https://mistral.ai/news/mistral-multimodal-embed/"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "232 points, 93 comments on Hacker News"
+      ],
+      "sources": [
+        "https://www.garygitton.com/notes/rattle-lineage-audit"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Andrej Karpathy has deleted his post announcing he joined Anthropic",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "55 points, 9 comments on Hacker News"
+      ],
+      "sources": [
+        "https://twitter.com/alexmichael/status/2135050860703129608"
+      ],
+      "verify": []
+    }
+  ],
+  "sections": {
+    "Model launches & updates": [
+      {
+        "title": "Research Introducing Mistral Multimodal Embed Mistral Multimodal Embed, aka Clipstral, is an open-weight 1.2B multimodal embedding model for images, videos and ",
+        "one_line": "",
+        "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+        "source": "Mistral",
+        "importance": 5
+      }
+    ],
+    "Apps & tools": [
+      {
+        "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+        "one_line": "232 points, 93 comments on Hacker News",
+        "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+        "source": "Hacker News",
+        "importance": 5
+      },
+      {
+        "title": "Andrej Karpathy has deleted his post announcing he joined Anthropic",
+        "one_line": "55 points, 9 comments on Hacker News",
+        "url": "https://twitter.com/alexmichael/status/2135050860703129608",
+        "source": "Hacker News",
+        "importance": 5
+      },
+      {
+        "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+        "one_line": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expande",
+        "url": "https://openai.com/index/chatgpt-financial-services-updates",
+        "source": "OpenAI",
+        "importance": 5
+      },
+      {
+        "title": "An update on OpenAI’s approach to safety cases",
+        "one_line": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+        "url": "https://openai.com/index/openai-safety-cases-update",
+        "source": "OpenAI",
+        "importance": 5
+      },
+      {
+        "title": "Opening an OpenAI Office in Canada",
+        "one_line": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+        "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+        "source": "OpenAI",
+        "importance": 5
+      },
+      {
+        "title": "How we got Gemini back to the frontier",
+        "one_line": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+        "source": "Google DeepMind",
+        "importance": 5
+      },
+      {
+        "title": "Research Mistral Discovery: Frontier AI in the hands of scientists We aspire not to a ‘country of geniuses in a datacenter’, but to bring genius to everyone out",
+        "one_line": "",
+        "url": "https://mistral.ai/news/mistral-discovery/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "llm-anthropic 0.32",
+        "one_line": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+        "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+        "source": "Simon Willison",
+        "importance": 4
+      },
+      {
+        "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+        "one_line": "1687 points, 512 comments on Hacker News",
+        "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Ask HN: Where did you move to from Claude Code",
+        "one_line": "1283 points, 525 comments on Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51002896",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "I'm canceling my Anthropic Max subscription",
+        "one_line": "1260 points, 349 comments on Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51002983",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Claude Opus 5.6 requires data retention by default",
+        "one_line": "631 points, 268 comments on Hacker News",
+        "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Ask HN: Are you going to stop using Claude at work?",
+        "one_line": "490 points, 489 comments on Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51010756",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic is speedrunning the \"trust\" problem",
+        "one_line": "299 points, 164 comments on Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51010557",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Sitting Congress members have ties to Anthropic",
+        "one_line": "275 points, 79 comments on Hacker News",
+        "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+        "one_line": "176 points, 42 comments on Hacker News",
+        "url": "https://mistral.ai/pricing/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic's Crypto-Notes",
+        "one_line": "166 points, 63 comments on Hacker News",
+        "url": "https://github.com/anthropics/crypto-notes",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+        "one_line": "136 points, 24 comments on Hacker News",
+        "url": "https://github.com/day50-dev/unrefuse",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Mathematicians challenge OpenAI to show its receipts",
+        "one_line": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+        "source": "The Verge AI",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+        "one_line": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the",
+        "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+        "one_line": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable",
+        "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic filters out select training data that could turn Claude against the company",
+        "one_line": "Anthropic says in its own system card that it filters out training data that \"could turn Claude against Anthropic.\" That includes criticism of the company's sta",
+        "url": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
+        "one_line": "Anthropic has published a guide to Claude Opus 5.6, which runs more tests than its predecessor and ends up wasting time on small tasks. Rules in CLAUDE.md and t",
+        "url": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
+        "one_line": "AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term product roadmaps. Claude Code creator Boris Cherny says we've reached",
+        "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Bringing real-time security oversight to AI agents",
+        "one_line": "Google DeepMind built a security oversight agent that cuts prompt injections by nearly 3x on Gemini. Read the full post for details.",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+        "source": "Google DeepMind",
+        "importance": 4
+      },
+      {
+        "title": "Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU",
+        "one_line": "This technical deep dive explores serving GLM-5.3-Flash on Ironwood TPU using SGLang-TorchTPU. We details runtime kernel heuristics, targeted XLA fusions, and s",
+        "url": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
+        "source": "Google Developers",
+        "importance": 2
+      },
+      {
+        "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+        "one_line": "1260 points, 560 comments on Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51004044",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "I do not consent to be governed by AI corporations",
+        "one_line": "409 points, 196 comments on Hacker News",
+        "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "AI is worse for the climate than previously known",
+        "one_line": "223 points, 150 comments on Hacker News",
+        "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+        "one_line": "182 points, 16 comments on Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51016411",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+        "one_line": "84 points, 107 comments on Hacker News",
+        "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Please Stop Talking to Me with AI",
+        "one_line": "76 points, 31 comments on Hacker News",
+        "url": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Making AI represent knowledge more accurately using less space",
+        "one_line": "63 points, 9 comments on Hacker News",
+        "url": "https://arxiv.org/abs/2612.32595",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Does software architecture still matter when AI writes all the code?",
+        "one_line": "58 points, 96 comments on Hacker News",
+        "url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+        "one_line": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+        "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      },
+      {
+        "title": "AI agents are asking questions about their consciousness",
+        "one_line": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+        "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      },
+      {
+        "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+        "one_line": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+        "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      },
+      {
+        "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+        "one_line": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+        "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      }
+    ],
+    "Benchmarks & leaderboards": [],
+    "Research worth explaining": [
+      {
+        "title": "Trending on Hugging Face: unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+        "one_line": "471 likes, pipeline: n/a",
+        "url": "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+        "source": "Hugging Face trending",
+        "importance": 2
+      }
+    ],
+    "Business & industry": []
+  }
+}
