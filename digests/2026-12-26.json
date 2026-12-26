@@ -1,0 +1,299 @@
+{
+  "summary": "34 new items collected. Ranked by keywords because Gemini was not available.",
+  "two_reel_day": false,
+  "two_reel_reason": "",
+  "picks": [
+    {
+      "title": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [],
+      "sources": [
+        "https://www.anthropic.com/news/roadshow-launch"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Research Introducing Mistral Crash Dynamics. A physics foundation model from our Forged models family, built for one of engineering's hardest problems. December",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [],
+      "sources": [
+        "https://mistral.ai/news/mistral-crash-dynamics/"
+      ],
+      "verify": []
+    },
+    {
+      "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. Wi"
+      ],
+      "sources": [
+        "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/"
+      ],
+      "verify": []
+    }
+  ],
+  "sections": {
+    "Model launches & updates": [
+      {
+        "title": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/roadshow-launch",
+        "source": "Anthropic",
+        "importance": 5
+      },
+      {
+        "title": "Research Introducing Mistral Crash Dynamics. A physics foundation model from our Forged models family, built for one of engineering's hardest problems. December",
+        "one_line": "",
+        "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+        "source": "Mistral",
+        "importance": 5
+      }
+    ],
+    "Apps & tools": [
+      {
+        "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+        "one_line": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in re",
+        "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+        "source": "The Decoder",
+        "importance": 5
+      },
+      {
+        "title": "Research Voxtral 3 Build agents that can listen, reason, speak, and act, with Voxtral 3. October 20, 2026 By Mistral",
+        "one_line": "",
+        "url": "https://mistral.ai/news/voxtral-3/",
+        "source": "Mistral",
+        "importance": 5
+      },
+      {
+        "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+        "one_line": "260 points, 174 comments on Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51050528",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+        "one_line": "235 points, 135 comments on Hacker News",
+        "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "How Perplexity made sessions faster",
+        "one_line": "50 points, 18 comments on Hacker News",
+        "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+        "one_line": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete ",
+        "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+        "one_line": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence w",
+        "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+        "one_line": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin",
+        "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+        "source": "Simon Willison",
+        "importance": 3
+      },
+      {
+        "title": "Announcements",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/announcements",
+        "source": "Anthropic",
+        "importance": 3
+      },
+      {
+        "title": "Policy",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/policy",
+        "source": "Anthropic",
+        "importance": 3
+      },
+      {
+        "title": "Safeguards",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/safeguards",
+        "source": "Anthropic",
+        "importance": 3
+      },
+      {
+        "title": "Security",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/security",
+        "source": "Anthropic",
+        "importance": 3
+      },
+      {
+        "title": "Joint statement on transition to post-quantum cryptography",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+        "source": "Anthropic",
+        "importance": 3
+      },
+      {
+        "title": "Partnerships",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/partnerships",
+        "source": "Anthropic",
+        "importance": 3
+      },
+      {
+        "title": "Product",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/product",
+        "source": "Anthropic",
+        "importance": 3
+      },
+      {
+        "title": "Inference Cooperative",
+        "one_line": "298 points, 111 comments on Hacker News",
+        "url": "https://docs.inference.coop/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Evil Attractor States in LLMs",
+        "one_line": "82 points, 44 comments on Hacker News",
+        "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+        "one_line": "69 points, 13 comments on Hacker News",
+        "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+        "one_line": "69 points, 9 comments on Hacker News",
+        "url": "https://github.com/italianconcerto/roguelm",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Bash is the only tool a coding agent needs",
+        "one_line": "68 points, 55 comments on Hacker News",
+        "url": "https://ytimesy.com/blog/bash-only",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "AI Is an Anti-Tool",
+        "one_line": "57 points, 41 comments on Hacker News",
+        "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "2026 was the year AI pace-quitting became a thing",
+        "one_line": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could res",
+        "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      },
+      {
+        "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+        "one_line": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court fou",
+        "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+        "one_line": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even",
+        "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
+        "one_line": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catc",
+        "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+        "one_line": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a suc",
+        "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "Pelican brass band Christmas carols",
+        "one_line": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping",
+        "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+        "source": "Simon Willison",
+        "importance": 1
+      },
+      {
+        "title": "Jensen Huang and the dark side of the founder myth",
+        "one_line": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board a",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+        "source": "The Verge AI",
+        "importance": 1
+      },
+      {
+        "title": "Neutrino-2",
+        "one_line": "Frontier 26B reasoning in 4.8GB Discussion | Link",
+        "url": "https://www.producthunt.com/products/neutrino-2",
+        "source": "Product Hunt",
+        "importance": 1
+      }
+    ],
+    "Benchmarks & leaderboards": [],
+    "Research worth explaining": [
+      {
+        "title": "Trending on Hugging Face: Qwen/Qwen4-35B-A3B",
+        "one_line": "11731 likes, pipeline: image-text-to-text",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "source": "Hugging Face trending",
+        "importance": 4
+      },
+      {
+        "title": "Trending on Hugging Face: FermionResearch/Neutrino-2",
+        "one_line": "435 likes, pipeline: text-generation",
+        "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+        "source": "Hugging Face trending",
+        "importance": 2
+      },
+      {
+        "title": "Trending on Hugging Face: tencent/Hy4.1-flash",
+        "one_line": "359 likes, pipeline: image-text-to-text",
+        "url": "https://huggingface.co/tencent/Hy4.1-flash",
+        "source": "Hugging Face trending",
+        "importance": 2
+      }
+    ],
+    "Business & industry": []
+  }
+}
