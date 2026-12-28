@@ -1,0 +1,285 @@
+{
+  "summary": "32 new items collected. Ranked by keywords because Gemini was not available.",
+  "two_reel_day": false,
+  "two_reel_reason": "",
+  "picks": [
+    {
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used "
+      ],
+      "sources": [
+        "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, ",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [],
+      "sources": [
+        "https://www.anthropic.com/news/joint-statement-cryptography"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Read post : Introducing the SpaceX Super Intelligence Partner Network",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [],
+      "sources": [
+        "https://x.ai/news/partnernetworkannouncement"
+      ],
+      "verify": []
+    }
+  ],
+  "sections": {
+    "Model launches & updates": [
+      {
+        "title": "Read post : Introducing the SpaceX Super Intelligence Partner Network",
+        "one_line": "",
+        "url": "https://x.ai/news/partnernetworkannouncement",
+        "source": "xAI",
+        "importance": 5
+      }
+    ],
+    "Apps & tools": [
+      {
+        "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+        "one_line": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increa",
+        "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+        "source": "The Decoder",
+        "importance": 5
+      },
+      {
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, ",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "source": "Anthropic",
+        "importance": 5
+      },
+      {
+        "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+        "one_line": "169 points, 199 comments on Hacker News",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+        "one_line": "85 points, 65 comments on Hacker News",
+        "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+        "one_line": "85 points, 57 comments on Hacker News",
+        "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+        "one_line": "61 points, 18 comments on Hacker News",
+        "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "one_line": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+        "one_line": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge i",
+        "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+        "one_line": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model develop",
+        "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "We’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platfo",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+        "source": "Anthropic",
+        "importance": 4
+      },
+      {
+        "title": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
+        "one_line": "We ranked the 9 best AI code review tools on the same 2 independent tests. Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices, strengths ",
+        "url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/",
+        "source": "MarkTechPost",
+        "importance": 3
+      },
+      {
+        "title": "Today, we’re inviting members of the life sciences community to apply to work with us on special projects.",
+        "one_line": "",
+        "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+        "source": "Anthropic",
+        "importance": 3
+      },
+      {
+        "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+        "one_line": "523 points, 258 comments on Hacker News",
+        "url": "https://www.nippon.com/en/articles/-/58275",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+        "one_line": "358 points, 288 comments on Hacker News",
+        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "AI debt insurance cost surges to record level",
+        "one_line": "187 points, 130 comments on Hacker News",
+        "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+        "one_line": "143 points, 70 comments on Hacker News",
+        "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Things AI won't do in 2027",
+        "one_line": "101 points, 97 comments on Hacker News",
+        "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Ask HN: How Would AI Smell?",
+        "one_line": "75 points, 88 comments on Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51069669",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "US AI Compute to More Than Quintuple by 2028",
+        "one_line": "67 points, 71 comments on Hacker News",
+        "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+        "one_line": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer ",
+        "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+        "one_line": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after ",
+        "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "Publishing Git repos with a static site generator",
+        "one_line": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting ",
+        "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+        "source": "Simon Willison",
+        "importance": 1
+      },
+      {
+        "title": "Endings and Beginnings",
+        "one_line": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about",
+        "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+        "source": "Simon Willison",
+        "importance": 1
+      },
+      {
+        "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+        "one_line": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noti",
+        "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+        "source": "Simon Willison",
+        "importance": 1
+      },
+      {
+        "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+        "one_line": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World ",
+        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+        "source": "TechCrunch AI",
+        "importance": 1
+      },
+      {
+        "title": "Asia-Pacific ends 2026 on high cyber alert",
+        "one_line": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s persona",
+        "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+        "source": "TechCrunch AI",
+        "importance": 1
+      },
+      {
+        "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+        "one_line": "Tencent's Hy World 3 turns text or images into 3D scenes you can walk through and edit. A coding agent lets you move individual objects around. In a comparison ",
+        "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+        "source": "The Decoder",
+        "importance": 1
+      },
+      {
+        "title": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
+        "one_line": "A field guide to 12 voice AI technologies that defined 2026, from full-duplex models to deepfake detection. Each section covers how it works, the best tools and",
+        "url": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
+        "source": "MarkTechPost",
+        "importance": 1
+      },
+      {
+        "title": "Meet Superintelligence 1: A 72.9M Reasoning Model",
+        "one_line": "CyberTofue has released Superintelligence 1, a 72.9M-parameter reasoning model pretrained on 20B tokens. Version 1.1.0 reports 18.95% on GSM8K and 79.40% on Sci",
+        "url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
+        "source": "MarkTechPost",
+        "importance": 1
+      },
+      {
+        "title": "Meet Orion: A New Superhuman Optimization Software",
+        "one_line": "Orion is a mathematical optimization solver from SLAI and AutoKernel that does not rely on LLMs. Its self-reported charts show a lead over 2 unnamed commercial ",
+        "url": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
+        "source": "MarkTechPost",
+        "importance": 1
+      }
+    ],
+    "Benchmarks & leaderboards": [],
+    "Research worth explaining": [
+      {
+        "title": "Trending on Hugging Face: TelegramMessenger/TinyASR",
+        "one_line": "655 likes, pipeline: automatic-speech-recognition",
+        "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+        "source": "Hugging Face trending",
+        "importance": 2
+      }
+    ],
+    "Business & industry": []
+  }
+}
