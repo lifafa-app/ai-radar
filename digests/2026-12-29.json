@@ -1,0 +1,309 @@
+{
+  "summary": "35 new items collected. Ranked by keywords because Gemini was not available.",
+  "two_reel_day": false,
+  "two_reel_reason": "",
+  "picks": [
+    {
+      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference "
+      ],
+      "sources": [
+        "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "1913 points, 554 comments on Hacker News"
+      ],
+      "sources": [
+        "https://twitter.com/centendwiz/status/2137249654743941211"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "786 points, 282 comments on Hacker News"
+      ],
+      "sources": [
+        "https://github.com/LayoutXML/Umber-Finch-check"
+      ],
+      "verify": []
+    }
+  ],
+  "sections": {
+    "Model launches & updates": [],
+    "Apps & tools": [
+      {
+        "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+        "one_line": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long",
+        "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+        "source": "AWS Machine Learning",
+        "importance": 5
+      },
+      {
+        "title": "Anthropic is stealing researchers' work and banning their accounts?",
+        "one_line": "1913 points, 554 comments on Hacker News",
+        "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Check if Claude Desktop's hidden device check ran on your computer",
+        "one_line": "786 points, 282 comments on Hacker News",
+        "url": "https://github.com/LayoutXML/Umber-Finch-check",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Fraude – Anthropic Wall of Shame",
+        "one_line": "460 points, 93 comments on Hacker News",
+        "url": "https://edison-land.github.io/fraude/?lang=en",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "The Mind of a DeepSeek Engineer",
+        "one_line": "380 points, 201 comments on Hacker News",
+        "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Mistral AI discloses breach, asks users to rotate credentials",
+        "one_line": "154 points, 26 comments on Hacker News",
+        "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Removing a fraud prevention test from Claude",
+        "one_line": "143 points, 122 comments on Hacker News",
+        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Claude Desktop ran hidden system checks on users' PCs",
+        "one_line": "71 points, 14 comments on Hacker News",
+        "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+        "one_line": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competi",
+        "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+        "source": "TechCrunch AI",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+        "one_line": "Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called \"Umber Finch\" ran 153 system queries and tracked",
+        "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
+        "one_line": "Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon to stop help with breaking widely used cryptography. Post-quantum migration, s",
+        "url": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
+        "source": "MarkTechPost",
+        "importance": 3
+      },
+      {
+        "title": "6 ways to stick to your 2027 resolutions with Search",
+        "one_line": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+        "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+        "source": "Google AI",
+        "importance": 3
+      },
+      {
+        "title": "SomebodyGPT – Humans Replace AI",
+        "one_line": "385 points, 176 comments on Hacker News",
+        "url": "https://somebodygpt.com/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Geoffrey Hinton wants open weights banned",
+        "one_line": "286 points, 361 comments on Hacker News",
+        "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Doomerism is more exhausting than AI",
+        "one_line": "62 points, 43 comments on Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51089986",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "AI will go down as the worst invention by humankind",
+        "one_line": "53 points, 53 comments on Hacker News",
+        "url": "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Inference Cooperative",
+        "one_line": "50 points, 10 comments on Hacker News",
+        "url": "https://inference.coop/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "American companies must protect 'open-weight' AI from regulatory capture",
+        "one_line": "45 points, 2 comments on Hacker News",
+        "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+        "one_line": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defen",
+        "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      },
+      {
+        "title": "Can a word-guessing game keep AI under control?",
+        "one_line": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+        "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      },
+      {
+        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+        "one_line": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earl",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+        "source": "The Verge AI",
+        "importance": 2
+      },
+      {
+        "title": "I’m ready to hand my inbox over to AI",
+        "one_line": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then s",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+        "source": "The Verge AI",
+        "importance": 2
+      },
+      {
+        "title": "The year AI broke our faith in the written world",
+        "one_line": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you ",
+        "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+        "source": "The Verge AI",
+        "importance": 2
+      },
+      {
+        "title": "The AI race to where?",
+        "one_line": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatil",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+        "source": "The Verge AI",
+        "importance": 2
+      },
+      {
+        "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+        "one_line": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude",
+        "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "Users could be liable for what AI agents do, even when they have little control over them",
+        "one_line": "AI providers can act as \"shadow principals,\" steering software behind the scenes while leaving users on the hook for its mistakes, researchers at Harvard, Stanf",
+        "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
+        "one_line": "Today's AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could ex",
+        "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+        "one_line": "AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences. An analysis of 1.4 millio",
+        "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
+        "one_line": "Donald Trump has warned that tighter US chip export controls could trigger World War III, according to Axios. He argues the bill would make a Chinese attack on ",
+        "url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
+        "source": "The Decoder",
+        "importance": 1
+      },
+      {
+        "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+        "one_line": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 peo",
+        "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+        "source": "AWS Machine Learning",
+        "importance": 1
+      },
+      {
+        "title": "What Is a Token Factory? How It Works, Costs and Limits",
+        "one_line": "A token factory is computing infrastructure that turns power and prompts into AI tokens at volume. The name covers data centers, hosted APIs and software for GP",
+        "url": "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/",
+        "source": "MarkTechPost",
+        "importance": 1
+      },
+      {
+        "title": "What Is MCP? How It Works, What It Costs and Where It Fails",
+        "one_line": "MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server, and any AI app that s",
+        "url": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
+        "source": "MarkTechPost",
+        "importance": 1
+      },
+      {
+        "title": "What Is a Decision Model? How It Works, Best Models and Limits",
+        "one_line": "A decision model is an AI model that picks from answers you define and returns a probability for each one. This guide explains how decision models work, how the",
+        "url": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/",
+        "source": "MarkTechPost",
+        "importance": 1
+      }
+    ],
+    "Benchmarks & leaderboards": [],
+    "Research worth explaining": [
+      {
+        "title": "Trending on Hugging Face: neuphonic/neutts-mini-1",
+        "one_line": "598 likes, pipeline: text-to-speech",
+        "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+        "source": "Hugging Face trending",
+        "importance": 2
+      },
+      {
+        "title": "Trending on Hugging Face: unsloth/Qwen4-35B-A3B-GGUF",
+        "one_line": "5082 likes, pipeline: image-text-to-text",
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+        "source": "Hugging Face trending",
+        "importance": 2
+      }
+    ],
+    "Business & industry": []
+  }
+}
