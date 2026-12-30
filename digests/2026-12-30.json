@@ -1,0 +1,346 @@
+{
+  "summary": "47 new items collected. Ranked by keywords because Gemini was not available.",
+  "two_reel_day": false,
+  "two_reel_reason": "",
+  "picks": [
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "Here are Google’s latest AI updates from December 2026"
+      ],
+      "sources": [
+        "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+      ],
+      "verify": []
+    },
+    {
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "912 points, 408 comments on Hacker News"
+      ],
+      "sources": [
+        "https://twitter.com/dennisivy11/status/2137618379943084101"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Why Anthropic is a bad company",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "645 points, 289 comments on Hacker News"
+      ],
+      "sources": [
+        "https://osano.ai/words/anthropic-is-evil"
+      ],
+      "verify": []
+    }
+  ],
+  "sections": {
+    "Model launches & updates": [
+      {
+        "title": "The latest AI news we announced in December 2026",
+        "one_line": "Here are Google’s latest AI updates from December 2026",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+        "source": "Google AI",
+        "importance": 5
+      }
+    ],
+    "Apps & tools": [
+      {
+        "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+        "one_line": "912 points, 408 comments on Hacker News",
+        "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Why Anthropic is a bad company",
+        "one_line": "645 points, 289 comments on Hacker News",
+        "url": "https://osano.ai/words/anthropic-is-evil",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic removes Claude feature that silently scanned your devices",
+        "one_line": "629 points, 254 comments on Hacker News",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+        "one_line": "462 points, 118 comments on Hacker News",
+        "url": "https://github.com/simeronAI/marlin",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+        "one_line": "215 points, 77 comments on Hacker News",
+        "url": "https://kantiai.com/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic has lost the plot",
+        "one_line": "192 points, 47 comments on Hacker News",
+        "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+        "one_line": "190 points, 27 comments on Hacker News",
+        "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "ChatGPT is not your friend",
+        "one_line": "96 points, 97 comments on Hacker News",
+        "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic ignores training opt-out if your account is flagged for safety review",
+        "one_line": "95 points, 17 comments on Hacker News",
+        "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Trust in Claude Is Eroding",
+        "one_line": "89 points, 22 comments on Hacker News",
+        "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
+        "one_line": "85 points, 20 comments on Hacker News",
+        "url": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic under fire for hoovering up metadata on Claude users",
+        "one_line": "81 points, 1 comments on Hacker News",
+        "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
+        "one_line": "71 points, 39 comments on Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51100230",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Claude’s office suite is a logical step toward workplace slopification",
+        "one_line": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place t",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+        "source": "The Verge AI",
+        "importance": 4
+      },
+      {
+        "title": "Hacker steals code from two of Google's Gemini AI models",
+        "one_line": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal",
+        "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+        "one_line": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to C",
+        "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+        "one_line": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and ",
+        "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "60 of our biggest announcements in 2026",
+        "one_line": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+        "source": "Google AI",
+        "importance": 3
+      },
+      {
+        "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+        "one_line": "698 points, 396 comments on Hacker News",
+        "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Every \"rogue AI\" incident was prompted to go rogue",
+        "one_line": "462 points, 234 comments on Hacker News",
+        "url": "https://emeraldbook.org/news/dec-2526-2/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "AI is making everything sound the same",
+        "one_line": "154 points, 81 comments on Hacker News",
+        "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+        "one_line": "74 points, 8 comments on Hacker News",
+        "url": "https://github.com/colombo-77/trapman",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "UK jobs being 'devoured' by AI",
+        "one_line": "73 points, 116 comments on Hacker News",
+        "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
+        "one_line": "70 points, 64 comments on Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51104172",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "one_line": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+        "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      },
+      {
+        "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+        "one_line": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+        "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      },
+      {
+        "title": "AI will get cheaper to use, and pricier to build, in 2027",
+        "one_line": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI com",
+        "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      },
+      {
+        "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+        "one_line": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+        "source": "The Verge AI",
+        "importance": 2
+      },
+      {
+        "title": "PlayStation has been training AI on your personal data for months",
+        "one_line": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing use",
+        "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+        "source": "The Verge AI",
+        "importance": 2
+      },
+      {
+        "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+        "one_line": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabyt",
+        "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+        "one_line": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2",
+        "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "Amazon's Health AI points out potential security flaws in its own code",
+        "one_line": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the resear",
+        "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model",
+        "one_line": "Telegram has moved TinyASR, its on-device speech recognition library, from GPL-3.0 to Apache 2.0. It covers 75 languages in 30 to 38 MiB packs, but Apple Speech",
+        "url": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
+        "source": "MarkTechPost",
+        "importance": 2
+      },
+      {
+        "title": "Jarvis",
+        "one_line": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the mo",
+        "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+        "source": "Simon Willison",
+        "importance": 1
+      },
+      {
+        "title": "Quoting Amos Wenger",
+        "one_line": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may v",
+        "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+        "source": "Simon Willison",
+        "importance": 1
+      },
+      {
+        "title": "Datasette video advent calendar retrospective",
+        "one_line": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of ",
+        "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+        "source": "Simon Willison",
+        "importance": 1
+      }
+    ],
+    "Benchmarks & leaderboards": [],
+    "Research worth explaining": [
+      {
+        "title": "Trending on Hugging Face: sand-ai/MAGI-2",
+        "one_line": "526 likes, pipeline: text-to-video",
+        "url": "https://huggingface.co/sand-ai/MAGI-2",
+        "source": "Hugging Face trending",
+        "importance": 2
+      },
+      {
+        "title": "Trending on Hugging Face: openbmb/MiniCPM-o-5_5",
+        "one_line": "343 likes, pipeline: any-to-any",
+        "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+        "source": "Hugging Face trending",
+        "importance": 2
+      }
+    ],
+    "Business & industry": [
+      {
+        "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+        "one_line": "OpenAI is telling employees to prioritize revenue over user growth as it targets an IPO in the first half of 2027, according to the Financial Times. President G",
+        "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+        "source": "The Decoder",
+        "importance": 4
+      }
+    ]
+  }
+}
