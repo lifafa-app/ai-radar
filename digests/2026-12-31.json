@@ -1,0 +1,344 @@
+{
+  "summary": "42 new items collected. Ranked by keywords because Gemini was not available.",
+  "two_reel_day": false,
+  "two_reel_reason": "",
+  "picks": [
+    {
+      "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "Alibaba's Qwen team released Qwen-Image-3.5, a hosted image generation and editing model. It scores 1,481 on Arena's single image edit board, accepts 10 reference images, and charges $0.012 per 1K out"
+      ],
+      "sources": [
+        "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Securing machine-to-machine access to Gemini Enterprise agents",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authenti"
+      ],
+      "sources": [
+        "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/"
+      ],
+      "verify": []
+    },
+    {
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "why_now": "Top-scored item (keyword ranking; Gemini was not used).",
+      "hook": "",
+      "angle": "",
+      "format": "news-short",
+      "theme": "dark",
+      "length": "45-75s",
+      "key_facts": [
+        "1375 points, 587 comments on Hacker News"
+      ],
+      "sources": [
+        "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
+      ],
+      "verify": []
+    }
+  ],
+  "sections": {
+    "Model launches & updates": [],
+    "Apps & tools": [
+      {
+        "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
+        "one_line": "Alibaba's Qwen team released Qwen-Image-3.5, a hosted image generation and editing model. It scores 1,481 on Arena's single image edit board, accepts 10 referen",
+        "url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
+        "source": "MarkTechPost",
+        "importance": 5
+      },
+      {
+        "title": "Securing machine-to-machine access to Gemini Enterprise agents",
+        "one_line": "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isola",
+        "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+        "source": "Google Developers",
+        "importance": 4
+      },
+      {
+        "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+        "one_line": "1375 points, 587 comments on Hacker News",
+        "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "SpaceX used Anthropic AI to train Grok",
+        "one_line": "467 points, 393 comments on Hacker News",
+        "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+        "one_line": "125 points, 26 comments on Hacker News",
+        "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Claude 5.6 now bans genealogical research?",
+        "one_line": "114 points, 87 comments on Hacker News",
+        "url": "https://imgur.com/a/3YQon9a",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic is building a program to get right wing medias on board",
+        "one_line": "55 points, 27 comments on Hacker News",
+        "url": "https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic refused $100k refund to AI researcher",
+        "one_line": "42 points, 3 comments on Hacker News",
+        "url": "https://twitter.com/VictorTaelin/status/2138069426578805175",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "The 'No Claude' license hit 25,000 GitHub stars in 10 days, updated",
+        "one_line": "41 points, 6 comments on Hacker News",
+        "url": "https://thenewstack.io/no-claude-license-mitnc/",
+        "source": "Hacker News",
+        "importance": 4
+      },
+      {
+        "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+        "one_line": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a per",
+        "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+        "source": "The Verge AI",
+        "importance": 4
+      },
+      {
+        "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+        "one_line": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email s",
+        "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+        "source": "The Verge AI",
+        "importance": 4
+      },
+      {
+        "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+        "one_line": "For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers tu",
+        "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+        "one_line": "Alibaba ATH has released Qwen-Image-3.5, a new AI model for generating and editing images. The company says it can preserve details through hundreds of edits, c",
+        "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+        "one_line": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says",
+        "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+        "one_line": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal",
+        "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+        "source": "The Decoder",
+        "importance": 4
+      },
+      {
+        "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+        "one_line": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control ca",
+        "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+        "source": "The Decoder",
+        "importance": 3
+      },
+      {
+        "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
+        "one_line": "SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files. Google claims up to 50% fewer tokens, ",
+        "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+        "source": "MarkTechPost",
+        "importance": 3
+      },
+      {
+        "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+        "one_line": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configuratio",
+        "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+        "source": "AWS Machine Learning",
+        "importance": 3
+      },
+      {
+        "title": "Bringing Health AI to the Edge with MedGemma 2",
+        "one_line": "MedGemma 2 E4B is now available for Google AI Edge, enabling developers to run multimodal, tool-enabled health AI models 100% offline with mixed-precision INT4 ",
+        "url": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
+        "source": "Google Developers",
+        "importance": 2
+      },
+      {
+        "title": "How LLMs work, an intuitive and visual guide",
+        "one_line": "796 points, 171 comments on Hacker News",
+        "url": "https://www.jonathanlhuang.com/llms/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Shrooms.md – recreational drugs for your agent",
+        "one_line": "430 points, 136 comments on Hacker News",
+        "url": "https://github.com/xraymemory/shrooms.md",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Nobody asked for this AI future",
+        "one_line": "180 points, 194 comments on Hacker News",
+        "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+        "one_line": "64 points, 30 comments on Hacker News",
+        "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "The Most Important Question of the Post-AI Era",
+        "one_line": "55 points, 52 comments on Hacker News",
+        "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "Meta AI boss apologises for using slur and calling humans 'stupid'",
+        "one_line": "44 points, 25 comments on Hacker News",
+        "url": "https://www.bbc.com/news/articles/c6877pgrel7jo",
+        "source": "Hacker News",
+        "importance": 2
+      },
+      {
+        "title": "How to get the AI pop-ups in your Google Docs to go away",
+        "one_line": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+        "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+        "source": "TechCrunch AI",
+        "importance": 2
+      },
+      {
+        "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+        "one_line": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industr",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+        "source": "The Verge AI",
+        "importance": 2
+      },
+      {
+        "title": "The year AI hacked it all",
+        "one_line": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+        "source": "The Verge AI",
+        "importance": 2
+      },
+      {
+        "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
+        "one_line": "Starting in 2027, NEJM AI will require just one outside review instead of two and make AI-assisted editorial checks a standard part of peer review. The change c",
+        "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "When AI agents call, South Korea says it's OK to hang up",
+        "one_line": "South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people using ",
+        "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
+        "one_line": "Meta AI chief Alexandr Wang told a private gathering that humans were stupid compared with AI, according to The New York Times. In the scenario he laid out, AI ",
+        "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
+        "source": "The Decoder",
+        "importance": 2
+      },
+      {
+        "title": "Dropbox transforms product launch process with AWS Quick",
+        "one_line": "Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual pro",
+        "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+        "source": "AWS Machine Learning",
+        "importance": 2
+      },
+      {
+        "title": "Quoting Helen Toner",
+        "one_line": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indee",
+        "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+        "source": "Simon Willison",
+        "importance": 1
+      },
+      {
+        "title": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
+        "one_line": "We ranked 15 agent harnesses on cost per solved task, permissions, model choice, license and prompt size. With the same model, one harness can cost 4 times more",
+        "url": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/",
+        "source": "MarkTechPost",
+        "importance": 1
+      },
+      {
+        "title": "What Is an Agent Harness? How It Works, What It Costs and Where It Fails",
+        "one_line": "An agent harness is the software around an AI model that lets it do work. It runs the loop, gives the model tools, checks each action and decides when to stop. ",
+        "url": "https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/",
+        "source": "MarkTechPost",
+        "importance": 1
+      },
+      {
+        "title": "AI USB Hub",
+        "one_line": "Let your AI agent reboot one USB device at a time Discussion | Link",
+        "url": "https://www.producthunt.com/products/ai-usb-hub",
+        "source": "Product Hunt",
+        "importance": 1
+      },
+      {
+        "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+        "one_line": "Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live opera",
+        "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+        "source": "AWS Machine Learning",
+        "importance": 1
+      },
+      {
+        "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+        "one_line": "Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic A",
+        "url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+        "source": "AWS Machine Learning",
+        "importance": 1
+      },
+      {
+        "title": "Tesser",
+        "one_line": "A cloud machine for every coding agent and worktree Discussion | Link",
+        "url": "https://www.producthunt.com/products/tesser-2",
+        "source": "Product Hunt",
+        "importance": 1
+      }
+    ],
+    "Benchmarks & leaderboards": [],
+    "Research worth explaining": [
+      {
+        "title": "Trending on Hugging Face: ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+        "one_line": "502 likes, pipeline: image-text-to-text",
+        "url": "https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+        "source": "Hugging Face trending",
+        "importance": 2
+      }
+    ],
+    "Business & industry": []
+  }
+}
